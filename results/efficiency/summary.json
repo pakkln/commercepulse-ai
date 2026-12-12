@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v1",
+  "pipeline_runtime_sec": 12.283,
+  "insight_runtime_sec": 2.906,
+  "brief_runtime_sec": 9.284,
+  "insight_tokens": 4790,
+  "brief_tokens": 4562,
+  "verified_claims": 5,
+  "brief_validation_pass": true,
+  "campaign_briefs": 2,
+  "content_hooks": 6,
+  "manual_runtime_sec": 1530.691,
+  "total_tokens": 9352,
+  "time_saved_sec": 1518.4080000000001,
+  "time_reduction_percent": 99.19755195529339,
+  "speedup": 124.61865993649761
+}

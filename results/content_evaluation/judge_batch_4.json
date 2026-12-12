@@ -1,0 +1,45 @@
+{
+  "scores": [
+    {
+      "sample_id": "S16",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "The hook aligns perfectly with the insight on video duration and the campaign brief's focus on styling content."
+    },
+    {
+      "sample_id": "S17",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "Excellent alignment with the styling insight and campaign execution requirements for short-form video."
+    },
+    {
+      "sample_id": "S18",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "Strong alignment with the insight regarding video duration and the campaign's objective to drive conversion through styling."
+    },
+    {
+      "sample_id": "S19",
+      "factual": 4,
+      "alignment": 3,
+      "natural_thai": 5,
+      "actionability": 3,
+      "explanation": "The content is a livestream, which deviates from the campaign brief's specific execution instruction to create short-form videos under 30s."
+    },
+    {
+      "sample_id": "S20",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "Clear, actionable, and perfectly aligned with the styling-focused campaign strategy and insight."
+    }
+  ],
+  "total_tokens": 4707
+}

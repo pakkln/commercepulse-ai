@@ -1,0 +1,1229 @@
+[
+  {
+    "source_run": 1,
+    "hook": {
+      "category": "FMCG",
+      "product_id": "P006",
+      "voucher_id": "V01",
+      "insight_id": "I02",
+      "format": "livestream",
+      "hook_en": "Evening special: Free shipping on all shampoo orders.",
+      "hook_th": "โปรเด็ดช่วงเย็น ส่งฟรีทุกออเดอร์แชมพู",
+      "cta_en": "Claim your voucher.",
+      "cta_th": "เก็บคูปองส่งฟรีเลย"
+    },
+    "product": {
+      "product_id": "P006",
+      "name": "Shampoo 6",
+      "category": "FMCG",
+      "price": 154,
+      "stock": 2451
+    },
+    "voucher": {
+      "voucher_id": "V01",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "FMCG"
+    },
+    "insight": {
+      "insight_id": "I02",
+      "category": "FMCG",
+      "metric": "orders",
+      "metric_column": "avg_orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "query_id": "q04_livestream_slot",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071032186459487
+    },
+    "campaign_brief": {
+      "category": "FMCG",
+      "objective_en": "Drive order volume through optimized livestream timing and voucher selection.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อผ่านการเลือกช่วงเวลาไลฟ์สดและประเภทคูปองที่เหมาะสม",
+      "audience_en": "Value-seeking household shoppers.",
+      "audience_th": "กลุ่มลูกค้าที่เน้นความคุ้มค่าสำหรับการใช้ในครัวเรือน",
+      "strategy_en": "Prioritize evening livestream slots and free shipping vouchers.",
+      "strategy_th": "เน้นช่วงเวลาไลฟ์สดตอนเย็นและใช้คูปองส่งฟรี",
+      "schedule_en": "Schedule livestreams during evening hours for higher engagement.",
+      "schedule_th": "จัดไลฟ์สดในช่วงเวลาเย็นเพื่อเพิ่มโอกาสในการปิดการขาย",
+      "voucher_strategy_en": "Deploy free shipping vouchers as they show higher CVR compared to percentage discounts.",
+      "voucher_strategy_th": "เลือกใช้คูปองส่งฟรีเนื่องจากมีผลต่ออัตราการซื้อสูงกว่าคูปองส่วนลดเปอร์เซ็นต์",
+      "execution_en": "Host evening livestreams featuring products like Shampoo 6 and Body wash 23.",
+      "execution_th": "จัดไลฟ์สดช่วงเย็นโดยเน้นสินค้ากลุ่มผลิตภัณฑ์ดูแลร่างกาย เช่น Shampoo 6 และ Body wash 23",
+      "kpi": "Average Orders",
+      "insight_ids": [
+        "I02",
+        "I03"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S01"
+  },
+  {
+    "source_run": 1,
+    "hook": {
+      "category": "FMCG",
+      "product_id": "P023",
+      "voucher_id": "V01",
+      "insight_id": "I02",
+      "format": "livestream",
+      "hook_en": "Refresh your routine with our evening livestream deals.",
+      "hook_th": "เติมความสดชื่นด้วยโปรดีช่วงเย็นนี้เท่านั้น",
+      "cta_en": "Shop now.",
+      "cta_th": "ช้อปเลยคุ้มมาก"
+    },
+    "product": {
+      "product_id": "P023",
+      "name": "Body wash 23",
+      "category": "FMCG",
+      "price": 89,
+      "stock": 2441
+    },
+    "voucher": {
+      "voucher_id": "V01",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "FMCG"
+    },
+    "insight": {
+      "insight_id": "I02",
+      "category": "FMCG",
+      "metric": "orders",
+      "metric_column": "avg_orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "query_id": "q04_livestream_slot",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071032186459487
+    },
+    "campaign_brief": {
+      "category": "FMCG",
+      "objective_en": "Drive order volume through optimized livestream timing and voucher selection.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อผ่านการเลือกช่วงเวลาไลฟ์สดและประเภทคูปองที่เหมาะสม",
+      "audience_en": "Value-seeking household shoppers.",
+      "audience_th": "กลุ่มลูกค้าที่เน้นความคุ้มค่าสำหรับการใช้ในครัวเรือน",
+      "strategy_en": "Prioritize evening livestream slots and free shipping vouchers.",
+      "strategy_th": "เน้นช่วงเวลาไลฟ์สดตอนเย็นและใช้คูปองส่งฟรี",
+      "schedule_en": "Schedule livestreams during evening hours for higher engagement.",
+      "schedule_th": "จัดไลฟ์สดในช่วงเวลาเย็นเพื่อเพิ่มโอกาสในการปิดการขาย",
+      "voucher_strategy_en": "Deploy free shipping vouchers as they show higher CVR compared to percentage discounts.",
+      "voucher_strategy_th": "เลือกใช้คูปองส่งฟรีเนื่องจากมีผลต่ออัตราการซื้อสูงกว่าคูปองส่วนลดเปอร์เซ็นต์",
+      "execution_en": "Host evening livestreams featuring products like Shampoo 6 and Body wash 23.",
+      "execution_th": "จัดไลฟ์สดช่วงเย็นโดยเน้นสินค้ากลุ่มผลิตภัณฑ์ดูแลร่างกาย เช่น Shampoo 6 และ Body wash 23",
+      "kpi": "Average Orders",
+      "insight_ids": [
+        "I02",
+        "I03"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S02"
+  },
+  {
+    "source_run": 1,
+    "hook": {
+      "category": "FMCG",
+      "product_id": "P032",
+      "voucher_id": "V01",
+      "insight_id": "I03",
+      "format": "short_video",
+      "hook_en": "Snack time essential - grab it with free shipping.",
+      "hook_th": "ของว่างติดบ้านที่ต้องมี พร้อมโปรส่งฟรี",
+      "cta_en": "Buy now.",
+      "cta_th": "สั่งซื้อตอนนี้"
+    },
+    "product": {
+      "product_id": "P032",
+      "name": "Snack 32",
+      "category": "FMCG",
+      "price": 131,
+      "stock": 2435
+    },
+    "voucher": {
+      "voucher_id": "V01",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "FMCG"
+    },
+    "insight": {
+      "insight_id": "I03",
+      "category": "FMCG",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "free_shipping",
+      "segment_b": "pct_off",
+      "query_id": "q05_voucher",
+      "value_a": 0.1037,
+      "value_b": 0.0813,
+      "lift": 0.2755227552275523
+    },
+    "campaign_brief": {
+      "category": "FMCG",
+      "objective_en": "Drive order volume through optimized livestream timing and voucher selection.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อผ่านการเลือกช่วงเวลาไลฟ์สดและประเภทคูปองที่เหมาะสม",
+      "audience_en": "Value-seeking household shoppers.",
+      "audience_th": "กลุ่มลูกค้าที่เน้นความคุ้มค่าสำหรับการใช้ในครัวเรือน",
+      "strategy_en": "Prioritize evening livestream slots and free shipping vouchers.",
+      "strategy_th": "เน้นช่วงเวลาไลฟ์สดตอนเย็นและใช้คูปองส่งฟรี",
+      "schedule_en": "Schedule livestreams during evening hours for higher engagement.",
+      "schedule_th": "จัดไลฟ์สดในช่วงเวลาเย็นเพื่อเพิ่มโอกาสในการปิดการขาย",
+      "voucher_strategy_en": "Deploy free shipping vouchers as they show higher CVR compared to percentage discounts.",
+      "voucher_strategy_th": "เลือกใช้คูปองส่งฟรีเนื่องจากมีผลต่ออัตราการซื้อสูงกว่าคูปองส่วนลดเปอร์เซ็นต์",
+      "execution_en": "Host evening livestreams featuring products like Shampoo 6 and Body wash 23.",
+      "execution_th": "จัดไลฟ์สดช่วงเย็นโดยเน้นสินค้ากลุ่มผลิตภัณฑ์ดูแลร่างกาย เช่น Shampoo 6 และ Body wash 23",
+      "kpi": "Average Orders",
+      "insight_ids": [
+        "I02",
+        "I03"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S03"
+  },
+  {
+    "source_run": 2,
+    "hook": {
+      "category": "FMCG",
+      "product_id": "P006",
+      "voucher_id": "V01",
+      "insight_id": "I02",
+      "format": "livestream",
+      "hook_en": "Join us this evening for your daily essentials at the best value.",
+      "hook_th": "มาช้อปของใช้เข้าบ้านราคาสุดคุ้มไปพร้อมกันเย็นนี้เลยค่ะ",
+      "cta_en": "Tap to claim your free shipping voucher!",
+      "cta_th": "กดรับคูปองส่งฟรีตรงนี้เลย!"
+    },
+    "product": {
+      "product_id": "P006",
+      "name": "Shampoo 6",
+      "category": "FMCG",
+      "price": 154,
+      "stock": 2451
+    },
+    "voucher": {
+      "voucher_id": "V01",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "FMCG"
+    },
+    "insight": {
+      "insight_id": "I02",
+      "category": "FMCG",
+      "metric": "orders",
+      "metric_column": "avg_orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "query_id": "q04_livestream_slot",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071032186459487
+    },
+    "campaign_brief": {
+      "category": "FMCG",
+      "objective_en": "Increase total order volume for FMCG products during evening hours.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อสินค้ากลุ่ม FMCG ในช่วงเวลาเย็น",
+      "audience_en": "Shoppers looking for household essentials and snacks.",
+      "audience_th": "นักช้อปที่กำลังมองหาสินค้าอุปโภคบริโภคและขนมขบเคี้ยว",
+      "strategy_en": "Prioritize evening livestreaming slots and utilize free shipping vouchers to maximize conversion.",
+      "strategy_th": "เน้นการไลฟ์สดในช่วงเวลาเย็นและใช้คูปองส่งฟรีเพื่อเพิ่มอัตราการแปลงเป็นยอดขาย",
+      "schedule_en": "Focus livestream activities during evening hours (18:00-21:00).",
+      "schedule_th": "เน้นกิจกรรมไลฟ์สดในช่วงเวลาเย็น (18:00-21:00 น.)",
+      "voucher_strategy_en": "Deploy free shipping vouchers as the primary incentive.",
+      "voucher_strategy_th": "ใช้คูปองส่งฟรีเป็นแรงจูงใจหลักในการกระตุ้นยอดขาย",
+      "execution_en": "Host evening livestreams featuring product demonstrations with free shipping vouchers pinned.",
+      "execution_th": "จัดไลฟ์สดช่วงเย็นพร้อมสาธิตการใช้สินค้าและปักหมุดคูปองส่งฟรี",
+      "kpi": "Average orders per livestream",
+      "insight_ids": [
+        "I02",
+        "I03",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S04"
+  },
+  {
+    "source_run": 2,
+    "hook": {
+      "category": "FMCG",
+      "product_id": "P023",
+      "voucher_id": "V04",
+      "insight_id": "I03",
+      "format": "short_video",
+      "hook_en": "Refresh your routine with our top picks, shipping is on us.",
+      "hook_th": "เติมความสดชื่นให้กิจวัตรของคุณด้วยไอเทมเด็ด พร้อมส่งฟรีถึงบ้าน",
+      "cta_en": "Shop now with free shipping.",
+      "cta_th": "ช้อปเลยพร้อมส่งฟรี"
+    },
+    "product": {
+      "product_id": "P023",
+      "name": "Body wash 23",
+      "category": "FMCG",
+      "price": 89,
+      "stock": 2441
+    },
+    "voucher": {
+      "voucher_id": "V04",
+      "type": "free_shipping",
+      "value": 40,
+      "category_scope": "FMCG"
+    },
+    "insight": {
+      "insight_id": "I03",
+      "category": "FMCG",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "free_shipping",
+      "segment_b": "pct_off",
+      "query_id": "q05_voucher",
+      "value_a": 0.1037,
+      "value_b": 0.0813,
+      "lift": 0.2755227552275523
+    },
+    "campaign_brief": {
+      "category": "FMCG",
+      "objective_en": "Increase total order volume for FMCG products during evening hours.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อสินค้ากลุ่ม FMCG ในช่วงเวลาเย็น",
+      "audience_en": "Shoppers looking for household essentials and snacks.",
+      "audience_th": "นักช้อปที่กำลังมองหาสินค้าอุปโภคบริโภคและขนมขบเคี้ยว",
+      "strategy_en": "Prioritize evening livestreaming slots and utilize free shipping vouchers to maximize conversion.",
+      "strategy_th": "เน้นการไลฟ์สดในช่วงเวลาเย็นและใช้คูปองส่งฟรีเพื่อเพิ่มอัตราการแปลงเป็นยอดขาย",
+      "schedule_en": "Focus livestream activities during evening hours (18:00-21:00).",
+      "schedule_th": "เน้นกิจกรรมไลฟ์สดในช่วงเวลาเย็น (18:00-21:00 น.)",
+      "voucher_strategy_en": "Deploy free shipping vouchers as the primary incentive.",
+      "voucher_strategy_th": "ใช้คูปองส่งฟรีเป็นแรงจูงใจหลักในการกระตุ้นยอดขาย",
+      "execution_en": "Host evening livestreams featuring product demonstrations with free shipping vouchers pinned.",
+      "execution_th": "จัดไลฟ์สดช่วงเย็นพร้อมสาธิตการใช้สินค้าและปักหมุดคูปองส่งฟรี",
+      "kpi": "Average orders per livestream",
+      "insight_ids": [
+        "I02",
+        "I03",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S05"
+  },
+  {
+    "source_run": 2,
+    "hook": {
+      "category": "FMCG",
+      "product_id": "P032",
+      "voucher_id": "V01",
+      "insight_id": "I05",
+      "format": "short_video",
+      "hook_en": "Quick snack fix for your evening cravings.",
+      "hook_th": "หิวตอนเย็นเหรอ? จัดขนมอร่อยๆ ไปตุนไว้เลย",
+      "cta_en": "Get yours today.",
+      "cta_th": "สั่งซื้อได้เลยวันนี้"
+    },
+    "product": {
+      "product_id": "P032",
+      "name": "Snack 32",
+      "category": "FMCG",
+      "price": 131,
+      "stock": 2435
+    },
+    "voucher": {
+      "voucher_id": "V01",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "FMCG"
+    },
+    "insight": {
+      "insight_id": "I05",
+      "category": "All",
+      "metric": "CTR",
+      "metric_column": "ctr",
+      "segment_a": "30s_or_less",
+      "segment_b": "over_30s",
+      "query_id": "q07_video_duration",
+      "value_a": 0.0829,
+      "value_b": 0.066,
+      "lift": 0.25606060606060604
+    },
+    "campaign_brief": {
+      "category": "FMCG",
+      "objective_en": "Increase total order volume for FMCG products during evening hours.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อสินค้ากลุ่ม FMCG ในช่วงเวลาเย็น",
+      "audience_en": "Shoppers looking for household essentials and snacks.",
+      "audience_th": "นักช้อปที่กำลังมองหาสินค้าอุปโภคบริโภคและขนมขบเคี้ยว",
+      "strategy_en": "Prioritize evening livestreaming slots and utilize free shipping vouchers to maximize conversion.",
+      "strategy_th": "เน้นการไลฟ์สดในช่วงเวลาเย็นและใช้คูปองส่งฟรีเพื่อเพิ่มอัตราการแปลงเป็นยอดขาย",
+      "schedule_en": "Focus livestream activities during evening hours (18:00-21:00).",
+      "schedule_th": "เน้นกิจกรรมไลฟ์สดในช่วงเวลาเย็น (18:00-21:00 น.)",
+      "voucher_strategy_en": "Deploy free shipping vouchers as the primary incentive.",
+      "voucher_strategy_th": "ใช้คูปองส่งฟรีเป็นแรงจูงใจหลักในการกระตุ้นยอดขาย",
+      "execution_en": "Host evening livestreams featuring product demonstrations with free shipping vouchers pinned.",
+      "execution_th": "จัดไลฟ์สดช่วงเย็นพร้อมสาธิตการใช้สินค้าและปักหมุดคูปองส่งฟรี",
+      "kpi": "Average orders per livestream",
+      "insight_ids": [
+        "I02",
+        "I03",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S06"
+  },
+  {
+    "source_run": 3,
+    "hook": {
+      "category": "FMCG",
+      "product_id": "P006",
+      "voucher_id": "V01",
+      "insight_id": "I02",
+      "format": "livestream",
+      "hook_en": "Join us this evening for our best deals on daily essentials!",
+      "hook_th": "มาเจอกันเย็นนี้ พร้อมดีลเด็ดสินค้าจำเป็นที่คุณต้องมี!",
+      "cta_en": "Click to claim your free shipping voucher now.",
+      "cta_th": "กดรับคูปองส่งฟรีตอนนี้เลย"
+    },
+    "product": {
+      "product_id": "P006",
+      "name": "Shampoo 6",
+      "category": "FMCG",
+      "price": 154,
+      "stock": 2451
+    },
+    "voucher": {
+      "voucher_id": "V01",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "FMCG"
+    },
+    "insight": {
+      "insight_id": "I02",
+      "category": "FMCG",
+      "metric": "orders",
+      "metric_column": "avg_orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "query_id": "q04_livestream_slot",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071032186459487
+    },
+    "campaign_brief": {
+      "category": "FMCG",
+      "objective_en": "Increase order volume for daily essential products.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อสำหรับสินค้าอุปโภคบริโภคในชีวิตประจำวัน",
+      "audience_en": "Shoppers looking for convenience and value in daily essentials.",
+      "audience_th": "นักช้อปที่มองหาความสะดวกสบายและความคุ้มค่าในสินค้าจำเป็น",
+      "strategy_en": "Focus on evening livestreaming sessions and prioritize free shipping vouchers.",
+      "strategy_th": "เน้นการไลฟ์สดในช่วงเย็นและให้ความสำคัญกับคูปองส่งฟรี",
+      "schedule_en": "Evening hours (18:00 - 21:00) are recommended based on performance data.",
+      "schedule_th": "แนะนำช่วงเวลาเย็น (18:00 - 21:00 น.) ตามข้อมูลประสิทธิภาพ",
+      "voucher_strategy_en": "Utilize free shipping vouchers as they demonstrate higher conversion lift compared to percentage-off vouchers.",
+      "voucher_strategy_th": "ใช้คูปองส่งฟรีเนื่องจากมีอัตราการแปลงที่สูงกว่าเมื่อเทียบกับคูปองส่วนลดเปอร์เซ็นต์",
+      "execution_en": "Host evening livestreams featuring product demonstrations with embedded free shipping vouchers.",
+      "execution_th": "จัดไลฟ์สดช่วงเย็นโดยเน้นการสาธิตสินค้าพร้อมคูปองส่งฟรี",
+      "kpi": "Average order volume per session.",
+      "insight_ids": [
+        "I02",
+        "I03",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S07"
+  },
+  {
+    "source_run": 3,
+    "hook": {
+      "category": "FMCG",
+      "product_id": "P023",
+      "voucher_id": "V04",
+      "insight_id": "I03",
+      "format": "short_video",
+      "hook_en": "Refresh your routine with our top-rated body wash.",
+      "hook_th": "เติมความสดชื่นให้กิจวัตรของคุณด้วยครีมอาบน้ำยอดนิยม",
+      "cta_en": "Get free shipping on your order today.",
+      "cta_th": "รับสิทธิ์ส่งฟรีเมื่อสั่งซื้อวันนี้"
+    },
+    "product": {
+      "product_id": "P023",
+      "name": "Body wash 23",
+      "category": "FMCG",
+      "price": 89,
+      "stock": 2441
+    },
+    "voucher": {
+      "voucher_id": "V04",
+      "type": "free_shipping",
+      "value": 40,
+      "category_scope": "FMCG"
+    },
+    "insight": {
+      "insight_id": "I03",
+      "category": "FMCG",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "free_shipping",
+      "segment_b": "pct_off",
+      "query_id": "q05_voucher",
+      "value_a": 0.1037,
+      "value_b": 0.0813,
+      "lift": 0.2755227552275523
+    },
+    "campaign_brief": {
+      "category": "FMCG",
+      "objective_en": "Increase order volume for daily essential products.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อสำหรับสินค้าอุปโภคบริโภคในชีวิตประจำวัน",
+      "audience_en": "Shoppers looking for convenience and value in daily essentials.",
+      "audience_th": "นักช้อปที่มองหาความสะดวกสบายและความคุ้มค่าในสินค้าจำเป็น",
+      "strategy_en": "Focus on evening livestreaming sessions and prioritize free shipping vouchers.",
+      "strategy_th": "เน้นการไลฟ์สดในช่วงเย็นและให้ความสำคัญกับคูปองส่งฟรี",
+      "schedule_en": "Evening hours (18:00 - 21:00) are recommended based on performance data.",
+      "schedule_th": "แนะนำช่วงเวลาเย็น (18:00 - 21:00 น.) ตามข้อมูลประสิทธิภาพ",
+      "voucher_strategy_en": "Utilize free shipping vouchers as they demonstrate higher conversion lift compared to percentage-off vouchers.",
+      "voucher_strategy_th": "ใช้คูปองส่งฟรีเนื่องจากมีอัตราการแปลงที่สูงกว่าเมื่อเทียบกับคูปองส่วนลดเปอร์เซ็นต์",
+      "execution_en": "Host evening livestreams featuring product demonstrations with embedded free shipping vouchers.",
+      "execution_th": "จัดไลฟ์สดช่วงเย็นโดยเน้นการสาธิตสินค้าพร้อมคูปองส่งฟรี",
+      "kpi": "Average order volume per session.",
+      "insight_ids": [
+        "I02",
+        "I03",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S08"
+  },
+  {
+    "source_run": 3,
+    "hook": {
+      "category": "FMCG",
+      "product_id": "P032",
+      "voucher_id": "V01",
+      "insight_id": "I05",
+      "format": "short_video",
+      "hook_en": "Quick snack fix for your busy afternoon!",
+      "hook_th": "ตัวช่วยแก้หิวฉบับเร่งด่วนสำหรับยามบ่ายของคุณ!",
+      "cta_en": "Shop now with free shipping.",
+      "cta_th": "ช้อปเลยพร้อมส่งฟรี"
+    },
+    "product": {
+      "product_id": "P032",
+      "name": "Snack 32",
+      "category": "FMCG",
+      "price": 131,
+      "stock": 2435
+    },
+    "voucher": {
+      "voucher_id": "V01",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "FMCG"
+    },
+    "insight": {
+      "insight_id": "I05",
+      "category": "All",
+      "metric": "CTR",
+      "metric_column": "ctr",
+      "segment_a": "30s_or_less",
+      "segment_b": "over_30s",
+      "query_id": "q07_video_duration",
+      "value_a": 0.0829,
+      "value_b": 0.066,
+      "lift": 0.25606060606060604
+    },
+    "campaign_brief": {
+      "category": "FMCG",
+      "objective_en": "Increase order volume for daily essential products.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อสำหรับสินค้าอุปโภคบริโภคในชีวิตประจำวัน",
+      "audience_en": "Shoppers looking for convenience and value in daily essentials.",
+      "audience_th": "นักช้อปที่มองหาความสะดวกสบายและความคุ้มค่าในสินค้าจำเป็น",
+      "strategy_en": "Focus on evening livestreaming sessions and prioritize free shipping vouchers.",
+      "strategy_th": "เน้นการไลฟ์สดในช่วงเย็นและให้ความสำคัญกับคูปองส่งฟรี",
+      "schedule_en": "Evening hours (18:00 - 21:00) are recommended based on performance data.",
+      "schedule_th": "แนะนำช่วงเวลาเย็น (18:00 - 21:00 น.) ตามข้อมูลประสิทธิภาพ",
+      "voucher_strategy_en": "Utilize free shipping vouchers as they demonstrate higher conversion lift compared to percentage-off vouchers.",
+      "voucher_strategy_th": "ใช้คูปองส่งฟรีเนื่องจากมีอัตราการแปลงที่สูงกว่าเมื่อเทียบกับคูปองส่วนลดเปอร์เซ็นต์",
+      "execution_en": "Host evening livestreams featuring product demonstrations with embedded free shipping vouchers.",
+      "execution_th": "จัดไลฟ์สดช่วงเย็นโดยเน้นการสาธิตสินค้าพร้อมคูปองส่งฟรี",
+      "kpi": "Average order volume per session.",
+      "insight_ids": [
+        "I02",
+        "I03",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S09"
+  },
+  {
+    "source_run": 4,
+    "hook": {
+      "category": "FMCG",
+      "product_id": "P006",
+      "voucher_id": "V01",
+      "insight_id": "I02",
+      "format": "livestream",
+      "hook_en": "Join us this evening for exclusive deals on Shampoo 6!",
+      "hook_th": "แวะมาเจอกันเย็นนี้ พร้อมดีลพิเศษสำหรับแชมพู 6!",
+      "cta_en": "Shop now",
+      "cta_th": "ช้อปเลย"
+    },
+    "product": {
+      "product_id": "P006",
+      "name": "Shampoo 6",
+      "category": "FMCG",
+      "price": 154,
+      "stock": 2451
+    },
+    "voucher": {
+      "voucher_id": "V01",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "FMCG"
+    },
+    "insight": {
+      "insight_id": "I02",
+      "category": "FMCG",
+      "metric": "orders",
+      "metric_column": "avg_orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "query_id": "q04_livestream_slot",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071032186459487
+    },
+    "campaign_brief": {
+      "category": "FMCG",
+      "objective_en": "Increase total order volume for FMCG products.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อสินค้าอุปโภคบริโภค",
+      "audience_en": "Shoppers active during evening hours.",
+      "audience_th": "ผู้ใช้งานที่ช้อปปิ้งในช่วงเวลาเย็น",
+      "strategy_en": "Focus on evening livestream sessions and free shipping vouchers.",
+      "strategy_th": "เน้นการไลฟ์สดในช่วงเวลาเย็นและใช้โค้ดส่งฟรี",
+      "schedule_en": "Evening hours (18:00 - 21:00).",
+      "schedule_th": "ช่วงเวลาเย็น (18:00 - 21:00 น.)",
+      "voucher_strategy_en": "Prioritize free shipping vouchers as they show higher conversion.",
+      "voucher_strategy_th": "เน้นใช้โค้ดส่งฟรีเนื่องจากมีอัตราการซื้อที่สูงกว่า",
+      "execution_en": "Run 30-second video ads and evening livestreams featuring product demonstrations.",
+      "execution_th": "ทำวิดีโอสั้นไม่เกิน 30 วินาทีและจัดไลฟ์สดช่วงเย็นเพื่อสาธิตสินค้า",
+      "kpi": "Total orders and conversion rate",
+      "insight_ids": [
+        "I02",
+        "I03",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S10"
+  },
+  {
+    "source_run": 1,
+    "hook": {
+      "category": "Fashion",
+      "product_id": "P104",
+      "voucher_id": "V06",
+      "insight_id": "I01",
+      "format": "short_video",
+      "hook_en": "3 ways to style this blouse for any occasion.",
+      "hook_th": "3 ลุคสุดปังกับเสื้อตัวนี้ แมตช์ได้ทุกโอกาส",
+      "cta_en": "Shop the look now.",
+      "cta_th": "ช้อปเลย"
+    },
+    "product": {
+      "product_id": "P104",
+      "name": "Blouse 14",
+      "category": "Fashion",
+      "price": 341,
+      "stock": 2438
+    },
+    "voucher": {
+      "voucher_id": "V06",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "Fashion"
+    },
+    "insight": {
+      "insight_id": "I01",
+      "category": "Fashion",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "query_id": "q03_fashion_style",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.4569961489088576
+    },
+    "campaign_brief": {
+      "category": "Fashion",
+      "objective_en": "Increase conversion rate by emphasizing styling versatility.",
+      "objective_th": "เพิ่มอัตราการสั่งซื้อโดยเน้นการนำเสนอไอเดียการมิกซ์แอนด์แมตช์",
+      "audience_en": "Fashion-conscious shoppers looking for outfit inspiration.",
+      "audience_th": "กลุ่มลูกค้าที่สนใจแฟชั่นและมองหาไอเดียการแต่งตัว",
+      "strategy_en": "Focus on styling content over simple product showcases.",
+      "strategy_th": "เน้นการสร้างคอนเทนต์แบบ Styling มากกว่าการโชว์สินค้าเพียงอย่างเดียว",
+      "schedule_en": "Proposed experiment: Test posting short videos under 30 seconds.",
+      "schedule_th": "การทดลอง: ทดสอบโพสต์วิดีโอสั้นไม่เกิน 30 วินาที",
+      "voucher_strategy_en": "Use free shipping vouchers to incentivize checkouts.",
+      "voucher_strategy_th": "ใช้คูปองส่งฟรีเพื่อกระตุ้นให้เกิดการตัดสินใจซื้อ",
+      "execution_en": "Create short-form videos demonstrating how to style key items like Blouse 14 or Skirt 10.",
+      "execution_th": "สร้างวิดีโอสั้นสาธิตการแต่งตัวด้วยสินค้าหลัก เช่น Blouse 14 หรือ Skirt 10",
+      "kpi": "Conversion Rate (CVR)",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S11"
+  },
+  {
+    "source_run": 1,
+    "hook": {
+      "category": "Fashion",
+      "product_id": "P100",
+      "voucher_id": "V06",
+      "insight_id": "I01",
+      "format": "short_video",
+      "hook_en": "Stop wearing your skirt the same way, try this.",
+      "hook_th": "เปลี่ยนลุคเดิมๆ ให้ดูมีสไตล์ด้วยกระโปรงตัวนี้",
+      "cta_en": "Get yours today.",
+      "cta_th": "สั่งซื้อได้เลย"
+    },
+    "product": {
+      "product_id": "P100",
+      "name": "Skirt 10",
+      "category": "Fashion",
+      "price": 235,
+      "stock": 2423
+    },
+    "voucher": {
+      "voucher_id": "V06",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "Fashion"
+    },
+    "insight": {
+      "insight_id": "I01",
+      "category": "Fashion",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "query_id": "q03_fashion_style",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.4569961489088576
+    },
+    "campaign_brief": {
+      "category": "Fashion",
+      "objective_en": "Increase conversion rate by emphasizing styling versatility.",
+      "objective_th": "เพิ่มอัตราการสั่งซื้อโดยเน้นการนำเสนอไอเดียการมิกซ์แอนด์แมตช์",
+      "audience_en": "Fashion-conscious shoppers looking for outfit inspiration.",
+      "audience_th": "กลุ่มลูกค้าที่สนใจแฟชั่นและมองหาไอเดียการแต่งตัว",
+      "strategy_en": "Focus on styling content over simple product showcases.",
+      "strategy_th": "เน้นการสร้างคอนเทนต์แบบ Styling มากกว่าการโชว์สินค้าเพียงอย่างเดียว",
+      "schedule_en": "Proposed experiment: Test posting short videos under 30 seconds.",
+      "schedule_th": "การทดลอง: ทดสอบโพสต์วิดีโอสั้นไม่เกิน 30 วินาที",
+      "voucher_strategy_en": "Use free shipping vouchers to incentivize checkouts.",
+      "voucher_strategy_th": "ใช้คูปองส่งฟรีเพื่อกระตุ้นให้เกิดการตัดสินใจซื้อ",
+      "execution_en": "Create short-form videos demonstrating how to style key items like Blouse 14 or Skirt 10.",
+      "execution_th": "สร้างวิดีโอสั้นสาธิตการแต่งตัวด้วยสินค้าหลัก เช่น Blouse 14 หรือ Skirt 10",
+      "kpi": "Conversion Rate (CVR)",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S12"
+  },
+  {
+    "source_run": 1,
+    "hook": {
+      "category": "Fashion",
+      "product_id": "P137",
+      "voucher_id": "V06",
+      "insight_id": "I01",
+      "format": "livestream",
+      "hook_en": "Join our styling session and find your perfect fit.",
+      "hook_th": "มาดูไอเดียแต่งตัวด้วยยีนส์ตัวนี้กันในไลฟ์เลย",
+      "cta_en": "Tap to view.",
+      "cta_th": "กดดูสินค้าในไลฟ์"
+    },
+    "product": {
+      "product_id": "P137",
+      "name": "Jeans 47",
+      "category": "Fashion",
+      "price": 188,
+      "stock": 2417
+    },
+    "voucher": {
+      "voucher_id": "V06",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "Fashion"
+    },
+    "insight": {
+      "insight_id": "I01",
+      "category": "Fashion",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "query_id": "q03_fashion_style",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.4569961489088576
+    },
+    "campaign_brief": {
+      "category": "Fashion",
+      "objective_en": "Increase conversion rate by emphasizing styling versatility.",
+      "objective_th": "เพิ่มอัตราการสั่งซื้อโดยเน้นการนำเสนอไอเดียการมิกซ์แอนด์แมตช์",
+      "audience_en": "Fashion-conscious shoppers looking for outfit inspiration.",
+      "audience_th": "กลุ่มลูกค้าที่สนใจแฟชั่นและมองหาไอเดียการแต่งตัว",
+      "strategy_en": "Focus on styling content over simple product showcases.",
+      "strategy_th": "เน้นการสร้างคอนเทนต์แบบ Styling มากกว่าการโชว์สินค้าเพียงอย่างเดียว",
+      "schedule_en": "Proposed experiment: Test posting short videos under 30 seconds.",
+      "schedule_th": "การทดลอง: ทดสอบโพสต์วิดีโอสั้นไม่เกิน 30 วินาที",
+      "voucher_strategy_en": "Use free shipping vouchers to incentivize checkouts.",
+      "voucher_strategy_th": "ใช้คูปองส่งฟรีเพื่อกระตุ้นให้เกิดการตัดสินใจซื้อ",
+      "execution_en": "Create short-form videos demonstrating how to style key items like Blouse 14 or Skirt 10.",
+      "execution_th": "สร้างวิดีโอสั้นสาธิตการแต่งตัวด้วยสินค้าหลัก เช่น Blouse 14 หรือ Skirt 10",
+      "kpi": "Conversion Rate (CVR)",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S13"
+  },
+  {
+    "source_run": 2,
+    "hook": {
+      "category": "Fashion",
+      "product_id": "P100",
+      "voucher_id": "V06",
+      "insight_id": "I01",
+      "format": "short_video",
+      "hook_en": "Three ways to style this skirt for a perfect look.",
+      "hook_th": "3 ลุคสวยจากกระโปรงตัวเดียว แมตช์ยังไงให้ปัง",
+      "cta_en": "Shop the look now.",
+      "cta_th": "ช้อปไอเทมนี้เลย"
+    },
+    "product": {
+      "product_id": "P100",
+      "name": "Skirt 10",
+      "category": "Fashion",
+      "price": 235,
+      "stock": 2423
+    },
+    "voucher": {
+      "voucher_id": "V06",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "Fashion"
+    },
+    "insight": {
+      "insight_id": "I01",
+      "category": "Fashion",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "query_id": "q03_fashion_style",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.4569961489088576
+    },
+    "campaign_brief": {
+      "category": "Fashion",
+      "objective_en": "Improve conversion rates by focusing on styling content.",
+      "objective_th": "เพิ่มอัตราการแปลงเป็นยอดขายโดยเน้นเนื้อหาประเภทการจัดสไตล์การแต่งตัว",
+      "audience_en": "Fashion-conscious shoppers seeking outfit inspiration.",
+      "audience_th": "นักช้อปสายแฟชั่นที่มองหาไอเดียการแต่งตัว",
+      "strategy_en": "Shift content focus from simple product showcases to styling advice and outfit coordination.",
+      "strategy_th": "ปรับเปลี่ยนเนื้อหาจากการโชว์สินค้าแบบปกติเป็นการแนะนำการจัดสไตล์และการมิกซ์แอนด์แมตช์",
+      "schedule_en": "Proposed experiment: Maintain consistent daily posting schedule to test engagement.",
+      "schedule_th": "ข้อเสนอแนะเพื่อการทดสอบ: รักษาตารางการโพสต์ที่สม่ำเสมอในแต่ละวันเพื่อวัดผลการตอบรับ",
+      "voucher_strategy_en": "Proposed experiment: Test impact of free shipping vs percentage off vouchers on fashion items.",
+      "voucher_strategy_th": "ข้อเสนอแนะเพื่อการทดสอบ: ทดสอบผลกระทบของคูปองส่งฟรีเทียบกับคูปองส่วนลดเปอร์เซ็นต์สำหรับสินค้าแฟชั่น",
+      "execution_en": "Create short-form styling videos (under 30s) showing how to wear items like skirts and blouses.",
+      "execution_th": "สร้างวิดีโอสั้น (ไม่เกิน 30 วินาที) แนะนำการแต่งตัวด้วยกระโปรงและเสื้อเบลาส์",
+      "kpi": "Conversion Rate (CVR)",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S14"
+  },
+  {
+    "source_run": 2,
+    "hook": {
+      "category": "Fashion",
+      "product_id": "P104",
+      "voucher_id": "V09",
+      "insight_id": "I01",
+      "format": "livestream",
+      "hook_en": "Watch us style this blouse live for your next outing.",
+      "hook_th": "มาดูวิธีแมตช์เสื้อเบลาส์ตัวนี้ให้สวยเป๊ะสำหรับทริปถัดไปกันค่ะ",
+      "cta_en": "Check out the outfit details.",
+      "cta_th": "ดูรายละเอียดชุดที่นี่เลย"
+    },
+    "product": {
+      "product_id": "P104",
+      "name": "Blouse 14",
+      "category": "Fashion",
+      "price": 341,
+      "stock": 2438
+    },
+    "voucher": {
+      "voucher_id": "V09",
+      "type": "free_shipping",
+      "value": 40,
+      "category_scope": "Fashion"
+    },
+    "insight": {
+      "insight_id": "I01",
+      "category": "Fashion",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "query_id": "q03_fashion_style",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.4569961489088576
+    },
+    "campaign_brief": {
+      "category": "Fashion",
+      "objective_en": "Improve conversion rates by focusing on styling content.",
+      "objective_th": "เพิ่มอัตราการแปลงเป็นยอดขายโดยเน้นเนื้อหาประเภทการจัดสไตล์การแต่งตัว",
+      "audience_en": "Fashion-conscious shoppers seeking outfit inspiration.",
+      "audience_th": "นักช้อปสายแฟชั่นที่มองหาไอเดียการแต่งตัว",
+      "strategy_en": "Shift content focus from simple product showcases to styling advice and outfit coordination.",
+      "strategy_th": "ปรับเปลี่ยนเนื้อหาจากการโชว์สินค้าแบบปกติเป็นการแนะนำการจัดสไตล์และการมิกซ์แอนด์แมตช์",
+      "schedule_en": "Proposed experiment: Maintain consistent daily posting schedule to test engagement.",
+      "schedule_th": "ข้อเสนอแนะเพื่อการทดสอบ: รักษาตารางการโพสต์ที่สม่ำเสมอในแต่ละวันเพื่อวัดผลการตอบรับ",
+      "voucher_strategy_en": "Proposed experiment: Test impact of free shipping vs percentage off vouchers on fashion items.",
+      "voucher_strategy_th": "ข้อเสนอแนะเพื่อการทดสอบ: ทดสอบผลกระทบของคูปองส่งฟรีเทียบกับคูปองส่วนลดเปอร์เซ็นต์สำหรับสินค้าแฟชั่น",
+      "execution_en": "Create short-form styling videos (under 30s) showing how to wear items like skirts and blouses.",
+      "execution_th": "สร้างวิดีโอสั้น (ไม่เกิน 30 วินาที) แนะนำการแต่งตัวด้วยกระโปรงและเสื้อเบลาส์",
+      "kpi": "Conversion Rate (CVR)",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S15"
+  },
+  {
+    "source_run": 2,
+    "hook": {
+      "category": "Fashion",
+      "product_id": "P143",
+      "voucher_id": "V06",
+      "insight_id": "I05",
+      "format": "short_video",
+      "hook_en": "Effortless elegance in one dress.",
+      "hook_th": "สวยจบในชุดเดียว ลุคนี้ใครใส่ก็รอด",
+      "cta_en": "Grab your size before it's gone.",
+      "cta_th": "เลือกไซส์ที่ใช่ก่อนของหมด"
+    },
+    "product": {
+      "product_id": "P143",
+      "name": "Dress 53",
+      "category": "Fashion",
+      "price": 260,
+      "stock": 2375
+    },
+    "voucher": {
+      "voucher_id": "V06",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "Fashion"
+    },
+    "insight": {
+      "insight_id": "I05",
+      "category": "All",
+      "metric": "CTR",
+      "metric_column": "ctr",
+      "segment_a": "30s_or_less",
+      "segment_b": "over_30s",
+      "query_id": "q07_video_duration",
+      "value_a": 0.0829,
+      "value_b": 0.066,
+      "lift": 0.25606060606060604
+    },
+    "campaign_brief": {
+      "category": "Fashion",
+      "objective_en": "Improve conversion rates by focusing on styling content.",
+      "objective_th": "เพิ่มอัตราการแปลงเป็นยอดขายโดยเน้นเนื้อหาประเภทการจัดสไตล์การแต่งตัว",
+      "audience_en": "Fashion-conscious shoppers seeking outfit inspiration.",
+      "audience_th": "นักช้อปสายแฟชั่นที่มองหาไอเดียการแต่งตัว",
+      "strategy_en": "Shift content focus from simple product showcases to styling advice and outfit coordination.",
+      "strategy_th": "ปรับเปลี่ยนเนื้อหาจากการโชว์สินค้าแบบปกติเป็นการแนะนำการจัดสไตล์และการมิกซ์แอนด์แมตช์",
+      "schedule_en": "Proposed experiment: Maintain consistent daily posting schedule to test engagement.",
+      "schedule_th": "ข้อเสนอแนะเพื่อการทดสอบ: รักษาตารางการโพสต์ที่สม่ำเสมอในแต่ละวันเพื่อวัดผลการตอบรับ",
+      "voucher_strategy_en": "Proposed experiment: Test impact of free shipping vs percentage off vouchers on fashion items.",
+      "voucher_strategy_th": "ข้อเสนอแนะเพื่อการทดสอบ: ทดสอบผลกระทบของคูปองส่งฟรีเทียบกับคูปองส่วนลดเปอร์เซ็นต์สำหรับสินค้าแฟชั่น",
+      "execution_en": "Create short-form styling videos (under 30s) showing how to wear items like skirts and blouses.",
+      "execution_th": "สร้างวิดีโอสั้น (ไม่เกิน 30 วินาที) แนะนำการแต่งตัวด้วยกระโปรงและเสื้อเบลาส์",
+      "kpi": "Conversion Rate (CVR)",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S16"
+  },
+  {
+    "source_run": 3,
+    "hook": {
+      "category": "Fashion",
+      "product_id": "P104",
+      "voucher_id": "V06",
+      "insight_id": "I01",
+      "format": "short_video",
+      "hook_en": "Three ways to style this blouse for any occasion.",
+      "hook_th": "3 ลุคการแต่งตัวด้วยเสื้อตัวนี้ ใส่ไปไหนก็รอด",
+      "cta_en": "Tap to shop this look.",
+      "cta_th": "กดเพื่อช้อปลุคนี้"
+    },
+    "product": {
+      "product_id": "P104",
+      "name": "Blouse 14",
+      "category": "Fashion",
+      "price": 341,
+      "stock": 2438
+    },
+    "voucher": {
+      "voucher_id": "V06",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "Fashion"
+    },
+    "insight": {
+      "insight_id": "I01",
+      "category": "Fashion",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "query_id": "q03_fashion_style",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.4569961489088576
+    },
+    "campaign_brief": {
+      "category": "Fashion",
+      "objective_en": "Improve conversion rates through high-engagement styling content.",
+      "objective_th": "เพิ่มอัตราการแปลงด้วยคอนเทนต์การแต่งตัวที่น่าสนใจ",
+      "audience_en": "Fashion-conscious shoppers seeking style inspiration.",
+      "audience_th": "นักช้อปสายแฟชั่นที่มองหาแรงบันดาลใจในการแต่งตัว",
+      "strategy_en": "Prioritize 'styling' video content over simple product showcases to drive conversion.",
+      "strategy_th": "เน้นคอนเทนต์วิดีโอแบบ 'การแต่งตัว' (styling) มากกว่าการโชว์สินค้าแบบปกติ",
+      "schedule_en": "Proposed experiment: Test consistent daily posting frequency.",
+      "schedule_th": "ข้อเสนอแนะเพื่อทดลอง: ทดสอบความถี่ในการโพสต์อย่างสม่ำเสมอในแต่ละวัน",
+      "voucher_strategy_en": "Proposed experiment: Test free shipping vouchers to incentivize checkout.",
+      "voucher_strategy_th": "ข้อเสนอแนะเพื่อทดลอง: ทดสอบการใช้คูปองส่งฟรีเพื่อกระตุ้นการชำระเงิน",
+      "execution_en": "Create short-form videos (under 30s) demonstrating outfit combinations.",
+      "execution_th": "สร้างวิดีโอสั้น (ไม่เกิน 30 วินาที) ที่แสดงการแมตช์ชุดต่างๆ",
+      "kpi": "Conversion Rate (CVR).",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S17"
+  },
+  {
+    "source_run": 3,
+    "hook": {
+      "category": "Fashion",
+      "product_id": "P143",
+      "voucher_id": "V06",
+      "insight_id": "I05",
+      "format": "short_video",
+      "hook_en": "Effortless elegance in under 30 seconds.",
+      "hook_th": "สวยหรูดูดีได้ง่ายๆ ในเวลาไม่ถึง 30 วินาที",
+      "cta_en": "Check out the collection.",
+      "cta_th": "ดูคอลเลกชันเลย"
+    },
+    "product": {
+      "product_id": "P143",
+      "name": "Dress 53",
+      "category": "Fashion",
+      "price": 260,
+      "stock": 2375
+    },
+    "voucher": {
+      "voucher_id": "V06",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "Fashion"
+    },
+    "insight": {
+      "insight_id": "I05",
+      "category": "All",
+      "metric": "CTR",
+      "metric_column": "ctr",
+      "segment_a": "30s_or_less",
+      "segment_b": "over_30s",
+      "query_id": "q07_video_duration",
+      "value_a": 0.0829,
+      "value_b": 0.066,
+      "lift": 0.25606060606060604
+    },
+    "campaign_brief": {
+      "category": "Fashion",
+      "objective_en": "Improve conversion rates through high-engagement styling content.",
+      "objective_th": "เพิ่มอัตราการแปลงด้วยคอนเทนต์การแต่งตัวที่น่าสนใจ",
+      "audience_en": "Fashion-conscious shoppers seeking style inspiration.",
+      "audience_th": "นักช้อปสายแฟชั่นที่มองหาแรงบันดาลใจในการแต่งตัว",
+      "strategy_en": "Prioritize 'styling' video content over simple product showcases to drive conversion.",
+      "strategy_th": "เน้นคอนเทนต์วิดีโอแบบ 'การแต่งตัว' (styling) มากกว่าการโชว์สินค้าแบบปกติ",
+      "schedule_en": "Proposed experiment: Test consistent daily posting frequency.",
+      "schedule_th": "ข้อเสนอแนะเพื่อทดลอง: ทดสอบความถี่ในการโพสต์อย่างสม่ำเสมอในแต่ละวัน",
+      "voucher_strategy_en": "Proposed experiment: Test free shipping vouchers to incentivize checkout.",
+      "voucher_strategy_th": "ข้อเสนอแนะเพื่อทดลอง: ทดสอบการใช้คูปองส่งฟรีเพื่อกระตุ้นการชำระเงิน",
+      "execution_en": "Create short-form videos (under 30s) demonstrating outfit combinations.",
+      "execution_th": "สร้างวิดีโอสั้น (ไม่เกิน 30 วินาที) ที่แสดงการแมตช์ชุดต่างๆ",
+      "kpi": "Conversion Rate (CVR).",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S18"
+  },
+  {
+    "source_run": 3,
+    "hook": {
+      "category": "Fashion",
+      "product_id": "P100",
+      "voucher_id": "V09",
+      "insight_id": "I01",
+      "format": "livestream",
+      "hook_en": "Live styling session: Finding the perfect skirt fit.",
+      "hook_th": "ไลฟ์สดแต่งตัว: มาหาทรงกระโปรงที่ใช่สำหรับคุณกัน",
+      "cta_en": "Join the stream for exclusive offers.",
+      "cta_th": "เข้าชมไลฟ์เพื่อรับข้อเสนอพิเศษ"
+    },
+    "product": {
+      "product_id": "P100",
+      "name": "Skirt 10",
+      "category": "Fashion",
+      "price": 235,
+      "stock": 2423
+    },
+    "voucher": {
+      "voucher_id": "V09",
+      "type": "free_shipping",
+      "value": 40,
+      "category_scope": "Fashion"
+    },
+    "insight": {
+      "insight_id": "I01",
+      "category": "Fashion",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "query_id": "q03_fashion_style",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.4569961489088576
+    },
+    "campaign_brief": {
+      "category": "Fashion",
+      "objective_en": "Improve conversion rates through high-engagement styling content.",
+      "objective_th": "เพิ่มอัตราการแปลงด้วยคอนเทนต์การแต่งตัวที่น่าสนใจ",
+      "audience_en": "Fashion-conscious shoppers seeking style inspiration.",
+      "audience_th": "นักช้อปสายแฟชั่นที่มองหาแรงบันดาลใจในการแต่งตัว",
+      "strategy_en": "Prioritize 'styling' video content over simple product showcases to drive conversion.",
+      "strategy_th": "เน้นคอนเทนต์วิดีโอแบบ 'การแต่งตัว' (styling) มากกว่าการโชว์สินค้าแบบปกติ",
+      "schedule_en": "Proposed experiment: Test consistent daily posting frequency.",
+      "schedule_th": "ข้อเสนอแนะเพื่อทดลอง: ทดสอบความถี่ในการโพสต์อย่างสม่ำเสมอในแต่ละวัน",
+      "voucher_strategy_en": "Proposed experiment: Test free shipping vouchers to incentivize checkout.",
+      "voucher_strategy_th": "ข้อเสนอแนะเพื่อทดลอง: ทดสอบการใช้คูปองส่งฟรีเพื่อกระตุ้นการชำระเงิน",
+      "execution_en": "Create short-form videos (under 30s) demonstrating outfit combinations.",
+      "execution_th": "สร้างวิดีโอสั้น (ไม่เกิน 30 วินาที) ที่แสดงการแมตช์ชุดต่างๆ",
+      "kpi": "Conversion Rate (CVR).",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S19"
+  },
+  {
+    "source_run": 4,
+    "hook": {
+      "category": "Fashion",
+      "product_id": "P104",
+      "voucher_id": "V06",
+      "insight_id": "I01",
+      "format": "short_video",
+      "hook_en": "3 ways to style Blouse 14 for your next outing.",
+      "hook_th": "3 ลุคการแต่งตัวด้วยเสื้อเบลาส์ 14 สำหรับวันสบายๆ",
+      "cta_en": "Shop the look",
+      "cta_th": "ช้อปชุดนี้เลย"
+    },
+    "product": {
+      "product_id": "P104",
+      "name": "Blouse 14",
+      "category": "Fashion",
+      "price": 341,
+      "stock": 2438
+    },
+    "voucher": {
+      "voucher_id": "V06",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "Fashion"
+    },
+    "insight": {
+      "insight_id": "I01",
+      "category": "Fashion",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "query_id": "q03_fashion_style",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.4569961489088576
+    },
+    "campaign_brief": {
+      "category": "Fashion",
+      "objective_en": "Improve conversion rate through styling content.",
+      "objective_th": "เพิ่มอัตราการซื้อด้วยเนื้อหาการมิกซ์แอนด์แมทช์",
+      "audience_en": "Fashion-conscious shoppers looking for outfit inspiration.",
+      "audience_th": "กลุ่มลูกค้าสายแฟชั่นที่มองหาไอเดียการแต่งตัว",
+      "strategy_en": "Prioritize styling videos over simple product showcases.",
+      "strategy_th": "เน้นวิดีโอการแต่งตัวมากกว่าการโชว์สินค้าแบบปกติ",
+      "schedule_en": "Proposed experiment: Test posting throughout the day to find peak engagement.",
+      "schedule_th": "การทดลอง: ทดสอบโพสต์ตลอดทั้งวันเพื่อหาช่วงเวลาที่มีคนสนใจมากที่สุด",
+      "voucher_strategy_en": "Proposed experiment: Test free shipping vs percentage off vouchers.",
+      "voucher_strategy_th": "การทดลอง: ทดสอบการใช้โค้ดส่งฟรีเทียบกับโค้ดส่วนลดเปอร์เซ็นต์",
+      "execution_en": "Create short-form videos (under 30s) focusing on styling tips.",
+      "execution_th": "สร้างวิดีโอสั้น (ไม่เกิน 30 วินาที) ที่เน้นเทคนิคการแต่งตัว",
+      "kpi": "Conversion rate (CVR)",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    },
+    "source_validation_pass": true,
+    "sample_id": "S20"
+  }
+]

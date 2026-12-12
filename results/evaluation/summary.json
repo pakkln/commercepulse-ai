@@ -1,0 +1,171 @@
+{
+  "v1": {
+    "runs": 3,
+    "mean_metrics": {
+      "insight_recall": 0.9333333333333333,
+      "false_insight_rate": 0.0,
+      "numeric_accuracy": 1.0,
+      "grounding_rate": 1.0,
+      "verification_rate": 1.0,
+      "total_runtime_sec": 2.7213333333333334,
+      "total_tokens": 4783.666666666667
+    },
+    "individual_runs": [
+      {
+        "prompt_version": "v1",
+        "total_claims": 5,
+        "patterns_found": [
+          "P1",
+          "P2",
+          "P4",
+          "P5"
+        ],
+        "patterns_missing": [
+          "P3"
+        ],
+        "insight_recall": 0.8,
+        "false_insight_rate": 0.0,
+        "numeric_accuracy": 1.0,
+        "grounding_rate": 1.0,
+        "verification_rate": 1.0,
+        "insight_runtime_sec": 2.765,
+        "checker_runtime_sec": 0.083,
+        "total_runtime_sec": 2.848,
+        "input_tokens": 4127,
+        "output_tokens": 653,
+        "total_tokens": 4780
+      },
+      {
+        "prompt_version": "v1",
+        "total_claims": 5,
+        "patterns_found": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ],
+        "patterns_missing": [],
+        "insight_recall": 1.0,
+        "false_insight_rate": 0.0,
+        "numeric_accuracy": 1.0,
+        "grounding_rate": 1.0,
+        "verification_rate": 1.0,
+        "insight_runtime_sec": 2.819,
+        "checker_runtime_sec": 0.094,
+        "total_runtime_sec": 2.913,
+        "input_tokens": 4127,
+        "output_tokens": 657,
+        "total_tokens": 4784
+      },
+      {
+        "prompt_version": "v1",
+        "total_claims": 5,
+        "patterns_found": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ],
+        "patterns_missing": [],
+        "insight_recall": 1.0,
+        "false_insight_rate": 0.0,
+        "numeric_accuracy": 1.0,
+        "grounding_rate": 1.0,
+        "verification_rate": 1.0,
+        "insight_runtime_sec": 2.307,
+        "checker_runtime_sec": 0.096,
+        "total_runtime_sec": 2.403,
+        "input_tokens": 4127,
+        "output_tokens": 660,
+        "total_tokens": 4787
+      }
+    ]
+  },
+  "v2": {
+    "runs": 3,
+    "mean_metrics": {
+      "insight_recall": 0.8666666666666667,
+      "false_insight_rate": 0.0,
+      "numeric_accuracy": 1.0,
+      "grounding_rate": 1.0,
+      "verification_rate": 1.0,
+      "total_runtime_sec": 3.1733333333333333,
+      "total_tokens": 5037.333333333333
+    },
+    "individual_runs": [
+      {
+        "prompt_version": "v2",
+        "total_claims": 5,
+        "patterns_found": [
+          "P1",
+          "P2",
+          "P4",
+          "P5"
+        ],
+        "patterns_missing": [
+          "P3"
+        ],
+        "insight_recall": 0.8,
+        "false_insight_rate": 0.0,
+        "numeric_accuracy": 1.0,
+        "grounding_rate": 1.0,
+        "verification_rate": 1.0,
+        "insight_runtime_sec": 3.659,
+        "checker_runtime_sec": 0.102,
+        "total_runtime_sec": 3.761,
+        "input_tokens": 4380,
+        "output_tokens": 653,
+        "total_tokens": 5033
+      },
+      {
+        "prompt_version": "v2",
+        "total_claims": 5,
+        "patterns_found": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ],
+        "patterns_missing": [],
+        "insight_recall": 1.0,
+        "false_insight_rate": 0.0,
+        "numeric_accuracy": 1.0,
+        "grounding_rate": 1.0,
+        "verification_rate": 1.0,
+        "insight_runtime_sec": 3.002,
+        "checker_runtime_sec": 0.1,
+        "total_runtime_sec": 3.102,
+        "input_tokens": 4380,
+        "output_tokens": 666,
+        "total_tokens": 5046
+      },
+      {
+        "prompt_version": "v2",
+        "total_claims": 5,
+        "patterns_found": [
+          "P1",
+          "P2",
+          "P4",
+          "P5"
+        ],
+        "patterns_missing": [
+          "P3"
+        ],
+        "insight_recall": 0.8,
+        "false_insight_rate": 0.0,
+        "numeric_accuracy": 1.0,
+        "grounding_rate": 1.0,
+        "verification_rate": 1.0,
+        "insight_runtime_sec": 2.561,
+        "checker_runtime_sec": 0.096,
+        "total_runtime_sec": 2.657,
+        "input_tokens": 4380,
+        "output_tokens": 653,
+        "total_tokens": 5033
+      }
+    ]
+  }
+}

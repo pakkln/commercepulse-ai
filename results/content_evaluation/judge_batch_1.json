@@ -1,0 +1,45 @@
+{
+  "scores": [
+    {
+      "sample_id": "S01",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "The content is accurate to the brief and insight, uses natural Thai, and provides a clear CTA."
+    },
+    {
+      "sample_id": "S02",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "The hook aligns perfectly with the evening livestream strategy and is written in a natural, engaging tone."
+    },
+    {
+      "sample_id": "S03",
+      "factual": 4,
+      "alignment": 3,
+      "natural_thai": 5,
+      "actionability": 4,
+      "explanation": "The content is natural, but the brief emphasizes evening livestreams, while this sample is a short video, creating a slight misalignment with the execution strategy."
+    },
+    {
+      "sample_id": "S04",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "Excellent alignment with the campaign brief and insight. The Thai copy is professional and highly actionable for a livestream context."
+    },
+    {
+      "sample_id": "S05",
+      "factual": 5,
+      "alignment": 4,
+      "natural_thai": 5,
+      "actionability": 4,
+      "explanation": "The content is high quality, but the brief focuses on livestreaming as the primary execution, whereas this is a short video format."
+    }
+  ],
+  "total_tokens": 4698
+}

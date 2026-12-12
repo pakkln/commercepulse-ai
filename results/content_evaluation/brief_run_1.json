@@ -1,0 +1,182 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.5,
+  "runtime_sec": 5.943,
+  "input_tokens": 2969,
+  "output_tokens": 1495,
+  "total_tokens": 4464,
+  "verified_insights": [
+    {
+      "insight_id": "I01",
+      "category": "Fashion",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "query_id": "q03_fashion_style",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.4569961489088576
+    },
+    {
+      "insight_id": "I02",
+      "category": "FMCG",
+      "metric": "orders",
+      "metric_column": "avg_orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "query_id": "q04_livestream_slot",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071032186459487
+    },
+    {
+      "insight_id": "I03",
+      "category": "FMCG",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "free_shipping",
+      "segment_b": "pct_off",
+      "query_id": "q05_voucher",
+      "value_a": 0.1037,
+      "value_b": 0.0813,
+      "lift": 0.2755227552275523
+    },
+    {
+      "insight_id": "I04",
+      "category": "Lifestyle",
+      "metric": "CTR",
+      "metric_column": "ctr",
+      "segment_a": "review",
+      "segment_b": "other_styles",
+      "query_id": "q06_lifestyle_style",
+      "value_a": 0.0937,
+      "value_b": 0.0694,
+      "lift": 0.3501440922190202
+    },
+    {
+      "insight_id": "I05",
+      "category": "All",
+      "metric": "CTR",
+      "metric_column": "ctr",
+      "segment_a": "30s_or_less",
+      "segment_b": "over_30s",
+      "query_id": "q07_video_duration",
+      "value_a": 0.0829,
+      "value_b": 0.066,
+      "lift": 0.25606060606060604
+    }
+  ],
+  "validation_pass": true,
+  "validation_errors": [],
+  "campaign_briefs": [
+    {
+      "category": "Fashion",
+      "objective_en": "Increase conversion rate by emphasizing styling versatility.",
+      "objective_th": "เพิ่มอัตราการสั่งซื้อโดยเน้นการนำเสนอไอเดียการมิกซ์แอนด์แมตช์",
+      "audience_en": "Fashion-conscious shoppers looking for outfit inspiration.",
+      "audience_th": "กลุ่มลูกค้าที่สนใจแฟชั่นและมองหาไอเดียการแต่งตัว",
+      "strategy_en": "Focus on styling content over simple product showcases.",
+      "strategy_th": "เน้นการสร้างคอนเทนต์แบบ Styling มากกว่าการโชว์สินค้าเพียงอย่างเดียว",
+      "schedule_en": "Proposed experiment: Test posting short videos under 30 seconds.",
+      "schedule_th": "การทดลอง: ทดสอบโพสต์วิดีโอสั้นไม่เกิน 30 วินาที",
+      "voucher_strategy_en": "Use free shipping vouchers to incentivize checkouts.",
+      "voucher_strategy_th": "ใช้คูปองส่งฟรีเพื่อกระตุ้นให้เกิดการตัดสินใจซื้อ",
+      "execution_en": "Create short-form videos demonstrating how to style key items like Blouse 14 or Skirt 10.",
+      "execution_th": "สร้างวิดีโอสั้นสาธิตการแต่งตัวด้วยสินค้าหลัก เช่น Blouse 14 หรือ Skirt 10",
+      "kpi": "Conversion Rate (CVR)",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    },
+    {
+      "category": "FMCG",
+      "objective_en": "Drive order volume through optimized livestream timing and voucher selection.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อผ่านการเลือกช่วงเวลาไลฟ์สดและประเภทคูปองที่เหมาะสม",
+      "audience_en": "Value-seeking household shoppers.",
+      "audience_th": "กลุ่มลูกค้าที่เน้นความคุ้มค่าสำหรับการใช้ในครัวเรือน",
+      "strategy_en": "Prioritize evening livestream slots and free shipping vouchers.",
+      "strategy_th": "เน้นช่วงเวลาไลฟ์สดตอนเย็นและใช้คูปองส่งฟรี",
+      "schedule_en": "Schedule livestreams during evening hours for higher engagement.",
+      "schedule_th": "จัดไลฟ์สดในช่วงเวลาเย็นเพื่อเพิ่มโอกาสในการปิดการขาย",
+      "voucher_strategy_en": "Deploy free shipping vouchers as they show higher CVR compared to percentage discounts.",
+      "voucher_strategy_th": "เลือกใช้คูปองส่งฟรีเนื่องจากมีผลต่ออัตราการซื้อสูงกว่าคูปองส่วนลดเปอร์เซ็นต์",
+      "execution_en": "Host evening livestreams featuring products like Shampoo 6 and Body wash 23.",
+      "execution_th": "จัดไลฟ์สดช่วงเย็นโดยเน้นสินค้ากลุ่มผลิตภัณฑ์ดูแลร่างกาย เช่น Shampoo 6 และ Body wash 23",
+      "kpi": "Average Orders",
+      "insight_ids": [
+        "I02",
+        "I03"
+      ]
+    }
+  ],
+  "hooks": [
+    {
+      "category": "Fashion",
+      "product_id": "P104",
+      "voucher_id": "V06",
+      "insight_id": "I01",
+      "format": "short_video",
+      "hook_en": "3 ways to style this blouse for any occasion.",
+      "hook_th": "3 ลุคสุดปังกับเสื้อตัวนี้ แมตช์ได้ทุกโอกาส",
+      "cta_en": "Shop the look now.",
+      "cta_th": "ช้อปเลย"
+    },
+    {
+      "category": "Fashion",
+      "product_id": "P100",
+      "voucher_id": "V06",
+      "insight_id": "I01",
+      "format": "short_video",
+      "hook_en": "Stop wearing your skirt the same way, try this.",
+      "hook_th": "เปลี่ยนลุคเดิมๆ ให้ดูมีสไตล์ด้วยกระโปรงตัวนี้",
+      "cta_en": "Get yours today.",
+      "cta_th": "สั่งซื้อได้เลย"
+    },
+    {
+      "category": "Fashion",
+      "product_id": "P137",
+      "voucher_id": "V06",
+      "insight_id": "I01",
+      "format": "livestream",
+      "hook_en": "Join our styling session and find your perfect fit.",
+      "hook_th": "มาดูไอเดียแต่งตัวด้วยยีนส์ตัวนี้กันในไลฟ์เลย",
+      "cta_en": "Tap to view.",
+      "cta_th": "กดดูสินค้าในไลฟ์"
+    },
+    {
+      "category": "FMCG",
+      "product_id": "P006",
+      "voucher_id": "V01",
+      "insight_id": "I02",
+      "format": "livestream",
+      "hook_en": "Evening special: Free shipping on all shampoo orders.",
+      "hook_th": "โปรเด็ดช่วงเย็น ส่งฟรีทุกออเดอร์แชมพู",
+      "cta_en": "Claim your voucher.",
+      "cta_th": "เก็บคูปองส่งฟรีเลย"
+    },
+    {
+      "category": "FMCG",
+      "product_id": "P023",
+      "voucher_id": "V01",
+      "insight_id": "I02",
+      "format": "livestream",
+      "hook_en": "Refresh your routine with our evening livestream deals.",
+      "hook_th": "เติมความสดชื่นด้วยโปรดีช่วงเย็นนี้เท่านั้น",
+      "cta_en": "Shop now.",
+      "cta_th": "ช้อปเลยคุ้มมาก"
+    },
+    {
+      "category": "FMCG",
+      "product_id": "P032",
+      "voucher_id": "V01",
+      "insight_id": "I03",
+      "format": "short_video",
+      "hook_en": "Snack time essential - grab it with free shipping.",
+      "hook_th": "ของว่างติดบ้านที่ต้องมี พร้อมโปรส่งฟรี",
+      "cta_en": "Buy now.",
+      "cta_th": "สั่งซื้อตอนนี้"
+    }
+  ]
+}

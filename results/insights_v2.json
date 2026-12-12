@@ -2,14 +2,36 @@
   "prompt_version": "v2",
   "model": "gemini-3.1-flash-lite",
   "temperature": 0.2,
-  "runtime_sec": 2.723,
-  "input_tokens": 3750,
-  "output_tokens": 660,
-  "total_tokens": 4410,
+  "runtime_sec": 2.968,
+  "input_tokens": 4380,
+  "output_tokens": 649,
+  "total_tokens": 5029,
   "insights": [
     {
-      "claim": "Free shipping vouchers demonstrate a significantly higher conversion rate compared to percentage-off vouchers.",
-      "category": "All",
+      "claim": "Fashion styling content achieves a higher conversion rate compared to showcase content.",
+      "category": "Fashion",
+      "metric": "CVR",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.457,
+      "query_id": "q03_fashion_style"
+    },
+    {
+      "claim": "Evening livestream slots generate significantly higher average orders per content compared to other hours.",
+      "category": "FMCG",
+      "metric": "orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071,
+      "query_id": "q04_livestream_slot"
+    },
+    {
+      "claim": "Free shipping vouchers drive a higher conversion rate than percentage-off vouchers.",
+      "category": "FMCG",
       "metric": "CVR",
       "segment_a": "free_shipping",
       "segment_b": "pct_off",
@@ -19,7 +41,7 @@
       "query_id": "q05_voucher"
     },
     {
-      "claim": "Lifestyle content using the 'review' style achieves a higher click-through rate than other styles.",
+      "claim": "Lifestyle review content demonstrates a higher click-through rate compared to other style groups.",
       "category": "Lifestyle",
       "metric": "CTR",
       "segment_a": "review",
@@ -30,7 +52,7 @@
       "query_id": "q06_lifestyle_style"
     },
     {
-      "claim": "Short-form video content (30s or less) drives a higher click-through rate compared to longer content.",
+      "claim": "Videos 30 seconds or less in duration achieve a higher click-through rate than videos over 30 seconds.",
       "category": "All",
       "metric": "CTR",
       "segment_a": "30s_or_less",
@@ -39,28 +61,6 @@
       "value_b": 0.066,
       "lift": 0.2561,
       "query_id": "q07_video_duration"
-    },
-    {
-      "claim": "Livestream content scheduled during evening slots generates higher average orders per content compared to other hours.",
-      "category": "All",
-      "metric": "orders",
-      "segment_a": "evening",
-      "segment_b": "other_hours",
-      "value_a": 43.44,
-      "value_b": 27.03,
-      "lift": 0.6071,
-      "query_id": "q04_livestream_slot"
-    },
-    {
-      "claim": "Fashion content using 'styling' techniques shows a higher conversion rate than 'showcase' style content.",
-      "category": "Fashion",
-      "metric": "CVR",
-      "segment_a": "styling",
-      "segment_b": "showcase",
-      "value_a": 0.1135,
-      "value_b": 0.0779,
-      "lift": 0.457,
-      "query_id": "q03_fashion_style"
     }
   ]
 }

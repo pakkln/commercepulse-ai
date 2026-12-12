@@ -1,0 +1,45 @@
+{
+  "scores": [
+    {
+      "sample_id": "S06",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "The content aligns perfectly with the campaign brief to target evening hours and uses the correct product and voucher type."
+    },
+    {
+      "sample_id": "S07",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "The hook is well-aligned with the evening livestream strategy and effectively incorporates the free shipping voucher."
+    },
+    {
+      "sample_id": "S08",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "The content is accurate and leverages the insight regarding free shipping vouchers to drive conversion."
+    },
+    {
+      "sample_id": "S09",
+      "factual": 3,
+      "alignment": 3,
+      "natural_thai": 5,
+      "actionability": 4,
+      "explanation": "The hook mentions 'afternoon' while the campaign brief specifically mandates an evening focus (18:00-21:00), creating a slight misalignment."
+    },
+    {
+      "sample_id": "S10",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "The content is clear, concise, and fully compliant with the campaign strategy for evening livestreaming."
+    }
+  ],
+  "total_tokens": 4774
+}

@@ -1,0 +1,206 @@
+{
+  "products": [
+    {
+      "product_id": "P006",
+      "name": "Shampoo 6",
+      "category": "FMCG",
+      "price": 154,
+      "stock": 2451
+    },
+    {
+      "product_id": "P023",
+      "name": "Body wash 23",
+      "category": "FMCG",
+      "price": 89,
+      "stock": 2441
+    },
+    {
+      "product_id": "P032",
+      "name": "Snack 32",
+      "category": "FMCG",
+      "price": 131,
+      "stock": 2435
+    },
+    {
+      "product_id": "P012",
+      "name": "Snack 12",
+      "category": "FMCG",
+      "price": 105,
+      "stock": 2353
+    },
+    {
+      "product_id": "P024",
+      "name": "Detergent 24",
+      "category": "FMCG",
+      "price": 142,
+      "stock": 2286
+    },
+    {
+      "product_id": "P003",
+      "name": "Body wash 3",
+      "category": "FMCG",
+      "price": 141,
+      "stock": 2217
+    },
+    {
+      "product_id": "P073",
+      "name": "Body wash 73",
+      "category": "FMCG",
+      "price": 219,
+      "stock": 2206
+    },
+    {
+      "product_id": "P042",
+      "name": "Snack 42",
+      "category": "FMCG",
+      "price": 102,
+      "stock": 2165
+    },
+    {
+      "product_id": "P045",
+      "name": "Tea 45",
+      "category": "FMCG",
+      "price": 188,
+      "stock": 2164
+    },
+    {
+      "product_id": "P019",
+      "name": "Detergent 19",
+      "category": "FMCG",
+      "price": 201,
+      "stock": 2155
+    },
+    {
+      "product_id": "P104",
+      "name": "Blouse 14",
+      "category": "Fashion",
+      "price": 341,
+      "stock": 2438
+    },
+    {
+      "product_id": "P100",
+      "name": "Skirt 10",
+      "category": "Fashion",
+      "price": 235,
+      "stock": 2423
+    },
+    {
+      "product_id": "P137",
+      "name": "Jeans 47",
+      "category": "Fashion",
+      "price": 188,
+      "stock": 2417
+    },
+    {
+      "product_id": "P143",
+      "name": "Dress 53",
+      "category": "Fashion",
+      "price": 260,
+      "stock": 2375
+    },
+    {
+      "product_id": "P132",
+      "name": "Jeans 42",
+      "category": "Fashion",
+      "price": 225,
+      "stock": 2350
+    },
+    {
+      "product_id": "P101",
+      "name": "T-shirt 11",
+      "category": "Fashion",
+      "price": 241,
+      "stock": 2317
+    },
+    {
+      "product_id": "P110",
+      "name": "Skirt 20",
+      "category": "Fashion",
+      "price": 262,
+      "stock": 2305
+    },
+    {
+      "product_id": "P116",
+      "name": "T-shirt 26",
+      "category": "Fashion",
+      "price": 266,
+      "stock": 2213
+    },
+    {
+      "product_id": "P139",
+      "name": "Blouse 49",
+      "category": "Fashion",
+      "price": 267,
+      "stock": 2065
+    },
+    {
+      "product_id": "P105",
+      "name": "Skirt 15",
+      "category": "Fashion",
+      "price": 216,
+      "stock": 2057
+    }
+  ],
+  "vouchers": [
+    {
+      "voucher_id": "V01",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "FMCG"
+    },
+    {
+      "voucher_id": "V02",
+      "type": "pct_off",
+      "value": 10,
+      "category_scope": "FMCG"
+    },
+    {
+      "voucher_id": "V03",
+      "type": "fixed_off",
+      "value": 20,
+      "category_scope": "FMCG"
+    },
+    {
+      "voucher_id": "V04",
+      "type": "free_shipping",
+      "value": 40,
+      "category_scope": "FMCG"
+    },
+    {
+      "voucher_id": "V05",
+      "type": "pct_off",
+      "value": 15,
+      "category_scope": "FMCG"
+    },
+    {
+      "voucher_id": "V06",
+      "type": "free_shipping",
+      "value": 30,
+      "category_scope": "Fashion"
+    },
+    {
+      "voucher_id": "V07",
+      "type": "pct_off",
+      "value": 10,
+      "category_scope": "Fashion"
+    },
+    {
+      "voucher_id": "V08",
+      "type": "fixed_off",
+      "value": 20,
+      "category_scope": "Fashion"
+    },
+    {
+      "voucher_id": "V09",
+      "type": "free_shipping",
+      "value": 40,
+      "category_scope": "Fashion"
+    },
+    {
+      "voucher_id": "V10",
+      "type": "pct_off",
+      "value": 15,
+      "category_scope": "Fashion"
+    }
+  ]
+}

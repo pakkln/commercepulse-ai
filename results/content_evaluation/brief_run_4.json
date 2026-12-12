@@ -1,0 +1,183 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.5,
+  "runtime_sec": 8.38,
+  "input_tokens": 2969,
+  "output_tokens": 1540,
+  "total_tokens": 4509,
+  "verified_insights": [
+    {
+      "insight_id": "I01",
+      "category": "Fashion",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "query_id": "q03_fashion_style",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.4569961489088576
+    },
+    {
+      "insight_id": "I02",
+      "category": "FMCG",
+      "metric": "orders",
+      "metric_column": "avg_orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "query_id": "q04_livestream_slot",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071032186459487
+    },
+    {
+      "insight_id": "I03",
+      "category": "FMCG",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "free_shipping",
+      "segment_b": "pct_off",
+      "query_id": "q05_voucher",
+      "value_a": 0.1037,
+      "value_b": 0.0813,
+      "lift": 0.2755227552275523
+    },
+    {
+      "insight_id": "I04",
+      "category": "Lifestyle",
+      "metric": "CTR",
+      "metric_column": "ctr",
+      "segment_a": "review",
+      "segment_b": "other_styles",
+      "query_id": "q06_lifestyle_style",
+      "value_a": 0.0937,
+      "value_b": 0.0694,
+      "lift": 0.3501440922190202
+    },
+    {
+      "insight_id": "I05",
+      "category": "All",
+      "metric": "CTR",
+      "metric_column": "ctr",
+      "segment_a": "30s_or_less",
+      "segment_b": "over_30s",
+      "query_id": "q07_video_duration",
+      "value_a": 0.0829,
+      "value_b": 0.066,
+      "lift": 0.25606060606060604
+    }
+  ],
+  "validation_pass": true,
+  "validation_errors": [],
+  "campaign_briefs": [
+    {
+      "category": "FMCG",
+      "objective_en": "Increase total order volume for FMCG products.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อสินค้าอุปโภคบริโภค",
+      "audience_en": "Shoppers active during evening hours.",
+      "audience_th": "ผู้ใช้งานที่ช้อปปิ้งในช่วงเวลาเย็น",
+      "strategy_en": "Focus on evening livestream sessions and free shipping vouchers.",
+      "strategy_th": "เน้นการไลฟ์สดในช่วงเวลาเย็นและใช้โค้ดส่งฟรี",
+      "schedule_en": "Evening hours (18:00 - 21:00).",
+      "schedule_th": "ช่วงเวลาเย็น (18:00 - 21:00 น.)",
+      "voucher_strategy_en": "Prioritize free shipping vouchers as they show higher conversion.",
+      "voucher_strategy_th": "เน้นใช้โค้ดส่งฟรีเนื่องจากมีอัตราการซื้อที่สูงกว่า",
+      "execution_en": "Run 30-second video ads and evening livestreams featuring product demonstrations.",
+      "execution_th": "ทำวิดีโอสั้นไม่เกิน 30 วินาทีและจัดไลฟ์สดช่วงเย็นเพื่อสาธิตสินค้า",
+      "kpi": "Total orders and conversion rate",
+      "insight_ids": [
+        "I02",
+        "I03",
+        "I05"
+      ]
+    },
+    {
+      "category": "Fashion",
+      "objective_en": "Improve conversion rate through styling content.",
+      "objective_th": "เพิ่มอัตราการซื้อด้วยเนื้อหาการมิกซ์แอนด์แมทช์",
+      "audience_en": "Fashion-conscious shoppers looking for outfit inspiration.",
+      "audience_th": "กลุ่มลูกค้าสายแฟชั่นที่มองหาไอเดียการแต่งตัว",
+      "strategy_en": "Prioritize styling videos over simple product showcases.",
+      "strategy_th": "เน้นวิดีโอการแต่งตัวมากกว่าการโชว์สินค้าแบบปกติ",
+      "schedule_en": "Proposed experiment: Test posting throughout the day to find peak engagement.",
+      "schedule_th": "การทดลอง: ทดสอบโพสต์ตลอดทั้งวันเพื่อหาช่วงเวลาที่มีคนสนใจมากที่สุด",
+      "voucher_strategy_en": "Proposed experiment: Test free shipping vs percentage off vouchers.",
+      "voucher_strategy_th": "การทดลอง: ทดสอบการใช้โค้ดส่งฟรีเทียบกับโค้ดส่วนลดเปอร์เซ็นต์",
+      "execution_en": "Create short-form videos (under 30s) focusing on styling tips.",
+      "execution_th": "สร้างวิดีโอสั้น (ไม่เกิน 30 วินาที) ที่เน้นเทคนิคการแต่งตัว",
+      "kpi": "Conversion rate (CVR)",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    }
+  ],
+  "hooks": [
+    {
+      "category": "FMCG",
+      "product_id": "P006",
+      "voucher_id": "V01",
+      "insight_id": "I02",
+      "format": "livestream",
+      "hook_en": "Join us this evening for exclusive deals on Shampoo 6!",
+      "hook_th": "แวะมาเจอกันเย็นนี้ พร้อมดีลพิเศษสำหรับแชมพู 6!",
+      "cta_en": "Shop now",
+      "cta_th": "ช้อปเลย"
+    },
+    {
+      "category": "FMCG",
+      "product_id": "P032",
+      "voucher_id": "V04",
+      "insight_id": "I03",
+      "format": "short_video",
+      "hook_en": "Snack 32 is back! Get free shipping on your order today.",
+      "hook_th": "ขนม 32 กลับมาแล้ว! รับสิทธิ์ส่งฟรีเมื่อสั่งซื้อวันนี้",
+      "cta_en": "Get voucher",
+      "cta_th": "เก็บโค้ดเลย"
+    },
+    {
+      "category": "FMCG",
+      "product_id": "P024",
+      "voucher_id": "V01",
+      "insight_id": "I05",
+      "format": "short_video",
+      "hook_en": "Quick clean with Detergent 24. See how it works in 30 seconds.",
+      "hook_th": "ซักสะอาดไวด้วยผงซักฟอก 24 ดูผลลัพธ์ใน 30 วินาที",
+      "cta_en": "Buy now",
+      "cta_th": "ซื้อเลย"
+    },
+    {
+      "category": "Fashion",
+      "product_id": "P104",
+      "voucher_id": "V06",
+      "insight_id": "I01",
+      "format": "short_video",
+      "hook_en": "3 ways to style Blouse 14 for your next outing.",
+      "hook_th": "3 ลุคการแต่งตัวด้วยเสื้อเบลาส์ 14 สำหรับวันสบายๆ",
+      "cta_en": "Shop the look",
+      "cta_th": "ช้อปชุดนี้เลย"
+    },
+    {
+      "category": "Fashion",
+      "product_id": "P100",
+      "voucher_id": "V09",
+      "insight_id": "I01",
+      "format": "livestream",
+      "hook_en": "Live now! Watch how we style Skirt 10 for any occasion.",
+      "hook_th": "ไลฟ์แล้ว! มาดูวิธีแมทช์กระโปรง 10 ให้เข้ากับทุกลุค",
+      "cta_en": "Join live",
+      "cta_th": "เข้าชมไลฟ์"
+    },
+    {
+      "category": "Fashion",
+      "product_id": "P137",
+      "voucher_id": "V06",
+      "insight_id": "I05",
+      "format": "short_video",
+      "hook_en": "Jeans 47: The perfect fit. Quick style guide in 30 seconds.",
+      "hook_th": "ยีนส์ 47 ทรงสวยเป๊ะ พร้อมไอเดียแต่งตัวใน 30 วินาที",
+      "cta_en": "Check it out",
+      "cta_th": "ดูสินค้า"
+    }
+  ]
+}

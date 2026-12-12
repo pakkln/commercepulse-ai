@@ -1,0 +1,212 @@
+
+import json
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / "results"
+
+
+def load(path):
+    return json.loads(
+        (RESULTS / path).read_text(encoding="utf-8")
+    )
+
+
+def save(filename, content):
+    (RESULTS / filename).write_text(
+        content, encoding="utf-8"
+    )
+    print(f"Created results/{filename}")
+
+
+def export_insights():
+
+    data = load("efficiency/benchmark_checked.json")
+
+    lines = [
+        "# Campaign Performance Review",
+        "",
+        "Generated from synthetic campaign data.",
+        "",
+        f"- Total claims: {data['total_claims']}",
+        f"- Verified claims: {data['verified_claims']}",
+        f"- Numeric accuracy: {data['numeric_accuracy']:.2%}",
+        f"- Structured grounding: {data['grounding_rate']:.2%}",
+        ""
+    ]
+
+    for index, item in enumerate(
+        data["checked_claims"], start=1
+    ):
+
+        claim = item["claim"]
+
+        lines.extend([
+            f"## Insight {index}",
+            "",
+            f"- Category: {claim['category']}",
+            f"- Metric: {claim['metric']}",
+            f"- Comparison: {claim['segment_a']} vs {claim['segment_b']}",
+            f"- Value A: {claim['value_a']}",
+            f"- Value B: {claim['value_b']}",
+            f"- Relative lift: {claim['lift']:.2%}",
+            f"- Query ID: `{claim['query_id']}`",
+            f"- Verified: {item['verified']}",
+            ""
+        ])
+
+        for warning in item["warnings"]:
+            lines.append(f"- Warning: {warning}")
+
+        for error in item["errors"]:
+            lines.append(f"- Error: {error}")
+
+        lines.append("")
+
+    save("sample_report.md", "\n".join(lines))
+
+
+def export_brief():
+
+    data = load("efficiency/benchmark_brief.json")
+
+    lines = [
+        "# Next-Campaign Marketing Brief",
+        "",
+        "Synthetic-data prototype for platform-level marketing teams.",
+        "",
+        f"Structural validation: {data['validation_pass']}",
+        "",
+        "Human review is required before execution.",
+        ""
+    ]
+
+    fields = [
+        ("Objective", "objective"),
+        ("Audience hypothesis", "audience"),
+        ("Content strategy", "strategy"),
+        ("Posting schedule", "schedule"),
+        ("Voucher strategy", "voucher_strategy"),
+        ("Execution plan", "execution")
+    ]
+
+    for brief in data["campaign_briefs"]:
+
+        lines.extend([
+            f"## {brief['category']}",
+            ""
+        ])
+
+        for title, key in fields:
+
+            lines.extend([
+                f"### {title}",
+                "",
+                brief[f"{key}_en"],
+                "",
+                brief[f"{key}_th"],
+                ""
+            ])
+
+        lines.extend([
+            f"- KPI: {brief['kpi']}",
+            f"- Supporting insights: {', '.join(brief['insight_ids'])}",
+            ""
+        ])
+
+    lines.append("## Bilingual Content Hooks")
+
+    for index, hook in enumerate(
+        data["hooks"], start=1
+    ):
+
+        lines.extend([
+            "",
+            f"### Hook {index} — {hook['category']}",
+            "",
+            f"- Format: {hook['format']}",
+            f"- Product ID: {hook['product_id']}",
+            f"- Voucher ID: {hook['voucher_id']}",
+            f"- Supporting insight: {hook['insight_id']}",
+            f"- Hook EN: {hook['hook_en']}",
+            f"- Hook TH: {hook['hook_th']}",
+            f"- CTA EN: {hook['cta_en']}",
+            f"- CTA TH: {hook['cta_th']}"
+        ])
+
+    lines.extend(["", "## Supporting Evidence", ""])
+
+    for insight in data["verified_insights"]:
+        lines.append(
+            f"- {insight['insight_id']}: "
+            f"`{insight['query_id']}` — "
+            f"{insight['segment_a']} vs "
+            f"{insight['segment_b']}, "
+            f"{insight['metric']}, "
+            f"lift {insight['lift']:.2%}"
+        )
+
+    save("sample_brief.md", "\n".join(lines))
+
+
+def export_metrics():
+
+    experiment = load("evaluation/summary.json")
+    content = load("content_evaluation/summary.json")
+    efficiency = load("efficiency/summary.json")
+
+    v1 = experiment["v1"]["mean_metrics"]
+    v2 = experiment["v2"]["mean_metrics"]
+
+    lines = [
+        "# Evaluation Results",
+        "",
+        "| Metric | Prompt v1 | Prompt v2 |",
+        "|---|---:|---:|"
+    ]
+
+    metrics = [
+        ("M1 — Verified pattern recall", "insight_recall"),
+        ("M2 — Decoy claim rate", "false_insight_rate"),
+        ("M3 — Numeric accuracy", "numeric_accuracy"),
+        ("M4 — Structured grounding", "grounding_rate")
+    ]
+
+    for label, key in metrics:
+        lines.append(
+            f"| {label} | {v1[key]:.2%} | {v2[key]:.2%} |"
+        )
+
+    lines.extend([
+        f"| Mean runtime | {v1['total_runtime_sec']:.3f} s | {v2['total_runtime_sec']:.3f} s |",
+        f"| Mean tokens | {v1['total_tokens']:.0f} | {v2['total_tokens']:.0f} |",
+        "",
+        "| Content and efficiency metrics | Result |",
+        "|---|---:|",
+        f"| M5 — Human quality | {content['human_quality_score']:.2f}/5 |",
+        f"| M6 — Human-LLM agreement | {content['human_llm_agreement']:.2%} |",
+        f"| Automated runtime | {efficiency['pipeline_runtime_sec']:.3f} s |",
+        f"| Assisted manual runtime | {efficiency['manual_runtime_sec']:.3f} s |",
+        f"| Observed time reduction | {efficiency['time_reduction_percent']:.2f}% |",
+        f"| Tokens per benchmark run | {efficiency['total_tokens']:,} |",
+        "| API cost | 0 — Gemini free-tier usage |",
+        "",
+        "## Methodology",
+        "",
+        "- Three runs per insight prompt.",
+        "- Twenty bilingual hook samples with one human evaluator.",
+        "- Agreement means average scores within one point.",
+        "- Decoy claim rate is a query-based proxy.",
+        "- Efficiency compares one assisted manual report with one automated run.",
+        "- Automated runtime excludes human review.",
+        "- All data is synthetic."
+    ])
+
+    save("eval_table.md", "\n".join(lines))
+
+
+if __name__ == "__main__":
+    export_insights()
+    export_brief()
+    export_metrics()

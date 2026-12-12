@@ -1,0 +1,162 @@
+[
+  {
+    "sample_id": "S01",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "The content is accurate to the brief and insight, uses natural Thai, and provides a clear CTA."
+  },
+  {
+    "sample_id": "S02",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "The hook aligns perfectly with the evening livestream strategy and is written in a natural, engaging tone."
+  },
+  {
+    "sample_id": "S03",
+    "factual": 4,
+    "alignment": 3,
+    "natural_thai": 5,
+    "actionability": 4,
+    "explanation": "The content is natural, but the brief emphasizes evening livestreams, while this sample is a short video, creating a slight misalignment with the execution strategy."
+  },
+  {
+    "sample_id": "S04",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "Excellent alignment with the campaign brief and insight. The Thai copy is professional and highly actionable for a livestream context."
+  },
+  {
+    "sample_id": "S05",
+    "factual": 5,
+    "alignment": 4,
+    "natural_thai": 5,
+    "actionability": 4,
+    "explanation": "The content is high quality, but the brief focuses on livestreaming as the primary execution, whereas this is a short video format."
+  },
+  {
+    "sample_id": "S06",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "The content aligns perfectly with the campaign brief to target evening hours and uses the correct product and voucher type."
+  },
+  {
+    "sample_id": "S07",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "The hook is well-aligned with the evening livestream strategy and effectively incorporates the free shipping voucher."
+  },
+  {
+    "sample_id": "S08",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "The content is accurate and leverages the insight regarding free shipping vouchers to drive conversion."
+  },
+  {
+    "sample_id": "S09",
+    "factual": 3,
+    "alignment": 3,
+    "natural_thai": 5,
+    "actionability": 4,
+    "explanation": "The hook mentions 'afternoon' while the campaign brief specifically mandates an evening focus (18:00-21:00), creating a slight misalignment."
+  },
+  {
+    "sample_id": "S10",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "The content is clear, concise, and fully compliant with the campaign strategy for evening livestreaming."
+  },
+  {
+    "sample_id": "S11",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "The content perfectly aligns with the campaign brief and insight, using natural Thai phrasing suitable for social commerce."
+  },
+  {
+    "sample_id": "S12",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "The hook is engaging and directly addresses the styling strategy requested in the brief."
+  },
+  {
+    "sample_id": "S13",
+    "factual": 3,
+    "alignment": 3,
+    "natural_thai": 5,
+    "actionability": 3,
+    "explanation": "The hook mentions 'Jeans 47' which is not explicitly listed as a key item in the execution brief (which specifies Blouse 14 or Skirt 10), though the format is appropriate."
+  },
+  {
+    "sample_id": "S14",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "Excellent alignment with the styling-focused strategy and natural, persuasive Thai copy."
+  },
+  {
+    "sample_id": "S15",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "The content is well-structured for a livestream format and aligns perfectly with the campaign objectives."
+  },
+  {
+    "sample_id": "S16",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "The hook aligns perfectly with the insight on video duration and the campaign brief's focus on styling content."
+  },
+  {
+    "sample_id": "S17",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "Excellent alignment with the styling insight and campaign execution requirements for short-form video."
+  },
+  {
+    "sample_id": "S18",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "Strong alignment with the insight regarding video duration and the campaign's objective to drive conversion through styling."
+  },
+  {
+    "sample_id": "S19",
+    "factual": 4,
+    "alignment": 3,
+    "natural_thai": 5,
+    "actionability": 3,
+    "explanation": "The content is a livestream, which deviates from the campaign brief's specific execution instruction to create short-form videos under 30s."
+  },
+  {
+    "sample_id": "S20",
+    "factual": 5,
+    "alignment": 5,
+    "natural_thai": 5,
+    "actionability": 5,
+    "explanation": "Clear, actionable, and perfectly aligned with the styling-focused campaign strategy and insight."
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "scores": [
+    {
+      "sample_id": "S11",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "The content perfectly aligns with the campaign brief and insight, using natural Thai phrasing suitable for social commerce."
+    },
+    {
+      "sample_id": "S12",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "The hook is engaging and directly addresses the styling strategy requested in the brief."
+    },
+    {
+      "sample_id": "S13",
+      "factual": 3,
+      "alignment": 3,
+      "natural_thai": 5,
+      "actionability": 3,
+      "explanation": "The hook mentions 'Jeans 47' which is not explicitly listed as a key item in the execution brief (which specifies Blouse 14 or Skirt 10), though the format is appropriate."
+    },
+    {
+      "sample_id": "S14",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "Excellent alignment with the styling-focused strategy and natural, persuasive Thai copy."
+    },
+    {
+      "sample_id": "S15",
+      "factual": 5,
+      "alignment": 5,
+      "natural_thai": 5,
+      "actionability": 5,
+      "explanation": "The content is well-structured for a livestream format and aligns perfectly with the campaign objectives."
+    }
+  ],
+  "total_tokens": 4735
+}

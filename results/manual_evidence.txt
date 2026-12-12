@@ -1,0 +1,285 @@
+{
+  "q01_funnel": [
+    {
+      "total_views": 5659617.0,
+      "total_clicks": 397359.0,
+      "total_add_to_cart": 126593.0,
+      "total_orders": 34210.0,
+      "total_revenue": 6194531.0,
+      "ctr": 0.0702,
+      "cart_rate": 0.3186,
+      "cvr": 0.0861,
+      "aov": 181.07
+    }
+  ],
+  "q02_category": [
+    {
+      "category": "FMCG",
+      "content_counts": 675,
+      "total_views": 3141017.0,
+      "total_clicks": 215686.0,
+      "total_orders": 19147.0,
+      "total_revenue": 2745482.0,
+      "ctr": 0.0687,
+      "cvr": 0.0888,
+      "aov": 143.39
+    },
+    {
+      "category": "Lifestyle",
+      "content_counts": 405,
+      "total_views": 1362159.0,
+      "total_clicks": 102154.0,
+      "total_orders": 8145.0,
+      "total_revenue": 1727446.0,
+      "ctr": 0.075,
+      "cvr": 0.0797,
+      "aov": 212.09
+    },
+    {
+      "category": "Fashion",
+      "content_counts": 405,
+      "total_views": 1113206.0,
+      "total_clicks": 76420.0,
+      "total_orders": 6701.0,
+      "total_revenue": 1668637.0,
+      "ctr": 0.0686,
+      "cvr": 0.0877,
+      "aov": 249.01
+    },
+    {
+      "category": "Electronics",
+      "content_counts": 15,
+      "total_views": 43235.0,
+      "total_clicks": 3099.0,
+      "total_orders": 217.0,
+      "total_revenue": 52966.0,
+      "ctr": 0.0717,
+      "cvr": 0.07,
+      "aov": 244.08
+    }
+  ],
+  "q03_fashion_style": [
+    {
+      "style": "styling",
+      "content_count": 98,
+      "total_clicks": 17690.0,
+      "total_orders": 2008.0,
+      "cvr": 0.1135
+    },
+    {
+      "style": "unboxing",
+      "content_count": 97,
+      "total_clicks": 18106.0,
+      "total_orders": 1470.0,
+      "cvr": 0.0812
+    },
+    {
+      "style": "review",
+      "content_count": 97,
+      "total_clicks": 18446.0,
+      "total_orders": 1496.0,
+      "cvr": 0.0811
+    },
+    {
+      "style": "showcase",
+      "content_count": 113,
+      "total_clicks": 22178.0,
+      "total_orders": 1727.0,
+      "cvr": 0.0779
+    }
+  ],
+  "q04_livestream_slot": [
+    {
+      "time_slot": "evening",
+      "content_count": 18,
+      "total_views": 129887.0,
+      "total_clicks": 8166.0,
+      "total_orders": 782.0,
+      "avg_orders": 43.44,
+      "total_revenue": 107094.0
+    },
+    {
+      "time_slot": "other_hours",
+      "content_count": 155,
+      "total_views": 732378.0,
+      "total_clicks": 47276.0,
+      "total_orders": 4189.0,
+      "avg_orders": 27.03,
+      "total_revenue": 579790.0
+    }
+  ],
+  "q05_voucher": [
+    {
+      "voucher_type": "free_shipping",
+      "content_count": 263,
+      "total_clicks": 81037.0,
+      "total_orders": 8403.0,
+      "total_redemptions": 5927.0,
+      "cvr": 0.1037,
+      "total_revenue": 1240599.0
+    },
+    {
+      "voucher_type": "pct_off",
+      "content_count": 255,
+      "total_clicks": 83377.0,
+      "total_orders": 6781.0,
+      "total_redemptions": 4692.0,
+      "cvr": 0.0813,
+      "total_revenue": 957442.0
+    },
+    {
+      "voucher_type": "fixed_off",
+      "content_count": 157,
+      "total_clicks": 51272.0,
+      "total_orders": 3963.0,
+      "total_redemptions": 2795.0,
+      "cvr": 0.0773,
+      "total_revenue": 547441.0
+    }
+  ],
+  "q06_lifestyle_style": [
+    {
+      "style_group": "review",
+      "content_count": 99,
+      "total_views": 315537.0,
+      "total_clicks": 29561.0,
+      "ctr": 0.0937,
+      "total_orders": 2391.0,
+      "total_revenue": 528213.0
+    },
+    {
+      "style_group": "other_styles",
+      "content_count": 306,
+      "total_views": 1046622.0,
+      "total_clicks": 72593.0,
+      "ctr": 0.0694,
+      "total_orders": 5754.0,
+      "total_revenue": 1199233.0
+    }
+  ],
+  "q07_video_duration": [
+    {
+      "duration_group": "30s_or_less",
+      "content_count": 374,
+      "total_views": 1402434.0,
+      "total_clicks": 116205.0,
+      "ctr": 0.0829,
+      "total_orders": 9967.0,
+      "total_revenue": 1796071.0
+    },
+    {
+      "duration_group": "over_30s",
+      "content_count": 361,
+      "total_views": 1308233.0,
+      "total_clicks": 86306.0,
+      "ctr": 0.066,
+      "total_orders": 7410.0,
+      "total_revenue": 1382330.0
+    }
+  ],
+  "q08_weekday": [
+    {
+      "weekday": "Sat",
+      "content_count": 204,
+      "total_views": 780077.0,
+      "total_clicks": 54908.0,
+      "total_orders": 4841.0,
+      "ctr": 0.0704,
+      "cvr": 0.0882,
+      "avg_orders": 23.73,
+      "total_revenue": 897886.0
+    },
+    {
+      "weekday": "Fri",
+      "content_count": 223,
+      "total_views": 835111.0,
+      "total_clicks": 58102.0,
+      "total_orders": 5117.0,
+      "ctr": 0.0696,
+      "cvr": 0.0881,
+      "avg_orders": 22.95,
+      "total_revenue": 924024.0
+    },
+    {
+      "weekday": "Tue",
+      "content_count": 205,
+      "total_views": 731288.0,
+      "total_clicks": 51696.0,
+      "total_orders": 4492.0,
+      "ctr": 0.0707,
+      "cvr": 0.0869,
+      "avg_orders": 21.91,
+      "total_revenue": 829132.0
+    },
+    {
+      "weekday": "Sun",
+      "content_count": 212,
+      "total_views": 799118.0,
+      "total_clicks": 56017.0,
+      "total_orders": 4844.0,
+      "ctr": 0.0701,
+      "cvr": 0.0865,
+      "avg_orders": 22.85,
+      "total_revenue": 850494.0
+    },
+    {
+      "weekday": "Thu",
+      "content_count": 216,
+      "total_views": 808315.0,
+      "total_clicks": 56781.0,
+      "total_orders": 4842.0,
+      "ctr": 0.0702,
+      "cvr": 0.0853,
+      "avg_orders": 22.42,
+      "total_revenue": 891471.0
+    },
+    {
+      "weekday": "Mon",
+      "content_count": 210,
+      "total_views": 815181.0,
+      "total_clicks": 57059.0,
+      "total_orders": 4818.0,
+      "ctr": 0.07,
+      "cvr": 0.0844,
+      "avg_orders": 22.94,
+      "total_revenue": 865611.0
+    },
+    {
+      "weekday": "Wed",
+      "content_count": 230,
+      "total_views": 890527.0,
+      "total_clicks": 62796.0,
+      "total_orders": 5256.0,
+      "ctr": 0.0705,
+      "cvr": 0.0837,
+      "avg_orders": 22.85,
+      "total_revenue": 935913.0
+    }
+  ],
+  "q09_thumbnail": [
+    {
+      "thumbnail_tone": "warm",
+      "content_count": 803,
+      "total_views": 3066763.0,
+      "total_clicks": 214678.0,
+      "total_orders": 18620.0,
+      "ctr": 0.07,
+      "cvr": 0.0867,
+      "avg_orders": 23.19,
+      "total_revenue": 3332413.0
+    },
+    {
+      "thumbnail_tone": "cool",
+      "content_count": 697,
+      "total_views": 2592854.0,
+      "total_clicks": 182681.0,
+      "total_orders": 15590.0,
+      "ctr": 0.0705,
+      "cvr": 0.0853,
+      "avg_orders": 22.37,
+      "total_revenue": 2862118.0
+    }
+  ]
+}
+
+Collected 9 SQL queries

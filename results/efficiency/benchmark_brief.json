@@ -1,0 +1,183 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.5,
+  "runtime_sec": 9.284,
+  "input_tokens": 2969,
+  "output_tokens": 1593,
+  "total_tokens": 4562,
+  "verified_insights": [
+    {
+      "insight_id": "I01",
+      "category": "Fashion",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "query_id": "q03_fashion_style",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.4569961489088576
+    },
+    {
+      "insight_id": "I02",
+      "category": "FMCG",
+      "metric": "orders",
+      "metric_column": "avg_orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "query_id": "q04_livestream_slot",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071032186459487
+    },
+    {
+      "insight_id": "I03",
+      "category": "FMCG",
+      "metric": "CVR",
+      "metric_column": "cvr",
+      "segment_a": "free_shipping",
+      "segment_b": "pct_off",
+      "query_id": "q05_voucher",
+      "value_a": 0.1037,
+      "value_b": 0.0813,
+      "lift": 0.2755227552275523
+    },
+    {
+      "insight_id": "I04",
+      "category": "Lifestyle",
+      "metric": "CTR",
+      "metric_column": "ctr",
+      "segment_a": "review",
+      "segment_b": "other_styles",
+      "query_id": "q06_lifestyle_style",
+      "value_a": 0.0937,
+      "value_b": 0.0694,
+      "lift": 0.3501440922190202
+    },
+    {
+      "insight_id": "I05",
+      "category": "All",
+      "metric": "CTR",
+      "metric_column": "ctr",
+      "segment_a": "30s_or_less",
+      "segment_b": "over_30s",
+      "query_id": "q07_video_duration",
+      "value_a": 0.0829,
+      "value_b": 0.066,
+      "lift": 0.25606060606060604
+    }
+  ],
+  "validation_pass": true,
+  "validation_errors": [],
+  "campaign_briefs": [
+    {
+      "category": "FMCG",
+      "objective_en": "Increase total order volume for daily necessity products.",
+      "objective_th": "เพิ่มยอดคำสั่งซื้อสินค้าอุปโภคบริโภคในชีวิตประจำวัน",
+      "audience_en": "Shoppers looking for essential household items and snacks.",
+      "audience_th": "กลุ่มลูกค้าที่มองหาสินค้าของใช้ในบ้านและขนมขบเคี้ยว",
+      "strategy_en": "Focus on evening livestream slots and prioritize free shipping vouchers to drive conversion.",
+      "strategy_th": "เน้นการไลฟ์สดในช่วงเวลาเย็น และใช้คูปองส่งฟรีเป็นหลักเพื่อกระตุ้นการตัดสินใจซื้อ",
+      "schedule_en": "Livestream sessions scheduled during evening hours.",
+      "schedule_th": "กำหนดการไลฟ์สดในช่วงเวลาเย็น",
+      "voucher_strategy_en": "Utilize free shipping vouchers as they demonstrate higher CVR compared to percentage-off vouchers.",
+      "voucher_strategy_th": "ใช้คูปองส่งฟรีเนื่องจากมีอัตราการเปลี่ยนเป็นยอดขาย (CVR) สูงกว่าคูปองส่วนลดเปอร์เซ็นต์",
+      "execution_en": "Run short video clips under 30 seconds to maximize CTR, paired with evening livestream events.",
+      "execution_th": "ทำคลิปวิดีโอสั้นไม่เกิน 30 วินาทีเพื่อเพิ่ม CTR ควบคู่ไปกับการไลฟ์สดในช่วงเย็น",
+      "kpi": "Total order volume and CVR.",
+      "insight_ids": [
+        "I02",
+        "I03",
+        "I05"
+      ]
+    },
+    {
+      "category": "Fashion",
+      "objective_en": "Improve conversion rate through high-engagement styling content.",
+      "objective_th": "เพิ่มอัตราการเปลี่ยนเป็นยอดขายผ่านคอนเทนต์การแต่งตัวที่น่าสนใจ",
+      "audience_en": "Fashion-conscious shoppers interested in outfit inspiration.",
+      "audience_th": "กลุ่มลูกค้าที่รักแฟชั่นและมองหาไอเดียการแต่งตัว",
+      "strategy_en": "Prioritize 'styling' content over simple product showcases to increase conversion.",
+      "strategy_th": "เน้นคอนเทนต์ประเภทการมิกซ์แอนด์แมทช์ (Styling) มากกว่าการโชว์สินค้าเพียงอย่างเดียวเพื่อเพิ่มยอดขาย",
+      "schedule_en": "Proposed experiment: Test posting frequency during peak fashion browsing hours.",
+      "schedule_th": "การทดลอง: ทดสอบความถี่ในการโพสต์ในช่วงเวลาที่มีการค้นหาสินค้าแฟชั่นสูงสุด",
+      "voucher_strategy_en": "Proposed experiment: Test free shipping vouchers to see if they impact Fashion CVR similarly to FMCG.",
+      "voucher_strategy_th": "การทดลอง: ทดสอบใช้คูปองส่งฟรีเพื่อดูว่าส่งผลต่อ CVR ในกลุ่มแฟชั่นเหมือนกับกลุ่ม FMCG หรือไม่",
+      "execution_en": "Create styling videos under 30 seconds showcasing outfits in real-life settings.",
+      "execution_th": "สร้างวิดีโอสั้นไม่เกิน 30 วินาทีที่เน้นการแต่งตัวในชีวิตจริง",
+      "kpi": "Conversion Rate (CVR).",
+      "insight_ids": [
+        "I01",
+        "I05"
+      ]
+    }
+  ],
+  "hooks": [
+    {
+      "category": "FMCG",
+      "product_id": "P006",
+      "voucher_id": "V01",
+      "insight_id": "I02",
+      "format": "livestream",
+      "hook_en": "Join us this evening for our best deals on shampoo!",
+      "hook_th": "มาเจอกันเย็นนี้ พร้อมดีลแชมพูสุดคุ้มที่ห้ามพลาด!",
+      "cta_en": "Click to join the live!",
+      "cta_th": "กดเข้าชมไลฟ์เลย!"
+    },
+    {
+      "category": "FMCG",
+      "product_id": "P032",
+      "voucher_id": "V04",
+      "insight_id": "I03",
+      "format": "short_video",
+      "hook_en": "Snack time! Get free shipping on your favorite treats.",
+      "hook_th": "ได้เวลาขนมแล้ว! รับสิทธิ์ส่งฟรีเมื่อสั่งขนมที่คุณชอบ",
+      "cta_en": "Shop now with free shipping.",
+      "cta_th": "ช้อปเลยพร้อมส่งฟรี"
+    },
+    {
+      "category": "FMCG",
+      "product_id": "P024",
+      "voucher_id": "V01",
+      "insight_id": "I05",
+      "format": "short_video",
+      "hook_en": "Clean clothes, no shipping fee. Quick tip inside!",
+      "hook_th": "เสื้อผ้าสะอาด แถมส่งฟรี เคล็ดลับง่ายๆ อยู่ในคลิปนี้!",
+      "cta_en": "Grab the voucher now.",
+      "cta_th": "เก็บคูปองเลย"
+    },
+    {
+      "category": "Fashion",
+      "product_id": "P143",
+      "voucher_id": "V06",
+      "insight_id": "I01",
+      "format": "short_video",
+      "hook_en": "3 ways to style this dress for any occasion.",
+      "hook_th": "3 ลุคสวยจากชุดเดรสตัวเดียว แมทช์ได้ทุกโอกาส",
+      "cta_en": "Check out the look.",
+      "cta_th": "ดูสไตล์เพิ่มเติม"
+    },
+    {
+      "category": "Fashion",
+      "product_id": "P101",
+      "voucher_id": "V09",
+      "insight_id": "I01",
+      "format": "livestream",
+      "hook_en": "Live styling session: How to wear this T-shirt today.",
+      "hook_th": "ไลฟ์สดแต่งตัว: มาดูวิธีแมทช์เสื้อยืดตัวนี้ให้ปังกัน",
+      "cta_en": "Join the styling live.",
+      "cta_th": "เข้าชมไลฟ์แต่งตัว"
+    },
+    {
+      "category": "Fashion",
+      "product_id": "P137",
+      "voucher_id": "V06",
+      "insight_id": "I05",
+      "format": "short_video",
+      "hook_en": "The perfect jeans fit for your daily style.",
+      "hook_th": "ยีนส์ทรงสวยที่เหมาะกับสไตล์ในทุกๆ วันของคุณ",
+      "cta_en": "Shop the style.",
+      "cta_th": "ช้อปสไตล์นี้เลย"
+    }
+  ]
+}

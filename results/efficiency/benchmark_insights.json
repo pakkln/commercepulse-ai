@@ -1,0 +1,66 @@
+{
+  "prompt_version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.2,
+  "runtime_sec": 2.906,
+  "input_tokens": 4127,
+  "output_tokens": 663,
+  "total_tokens": 4790,
+  "insights": [
+    {
+      "claim": "In the Fashion category, styling content significantly outperforms showcase content in conversion rate.",
+      "category": "Fashion",
+      "metric": "CVR",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.457,
+      "query_id": "q03_fashion_style"
+    },
+    {
+      "claim": "Livestream content scheduled during evening hours generates a higher average order volume compared to other time slots.",
+      "category": "FMCG",
+      "metric": "orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071,
+      "query_id": "q04_livestream_slot"
+    },
+    {
+      "claim": "Free shipping vouchers drive a higher conversion rate compared to percentage-off vouchers in the FMCG category.",
+      "category": "FMCG",
+      "metric": "CVR",
+      "segment_a": "free_shipping",
+      "segment_b": "pct_off",
+      "value_a": 0.1037,
+      "value_b": 0.0813,
+      "lift": 0.2755,
+      "query_id": "q05_voucher"
+    },
+    {
+      "claim": "Lifestyle content using a review style achieves a higher click-through rate than other styles.",
+      "category": "Lifestyle",
+      "metric": "CTR",
+      "segment_a": "review",
+      "segment_b": "other_styles",
+      "value_a": 0.0937,
+      "value_b": 0.0694,
+      "lift": 0.3501,
+      "query_id": "q06_lifestyle_style"
+    },
+    {
+      "claim": "Short-form video content (30s or less) generates a higher click-through rate than longer-form content.",
+      "category": "All",
+      "metric": "CTR",
+      "segment_a": "30s_or_less",
+      "segment_b": "over_30s",
+      "value_a": 0.0829,
+      "value_b": 0.066,
+      "lift": 0.2561,
+      "query_id": "q07_video_duration"
+    }
+  ]
+}

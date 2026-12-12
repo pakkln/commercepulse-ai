@@ -1,4 +1,4 @@
-
+from query_registry import QUERY_REGISTRY
 import os
 import json
 import sys
@@ -62,6 +62,8 @@ def generate_insights(version="v1"):
         instructions
         + "\n\n"
         + COMMON_RULES
+        + "\n\nQUERY METADATA:\n"
+        + json.dumps(QUERY_REGISTRY, ensure_ascii=False, indent=2)
         + "\n\nSQL EVIDENCE:\n"
         + json.dumps(evidence, ensure_ascii=False, indent=2)
     )

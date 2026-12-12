@@ -1,0 +1,12 @@
+{
+  "prompt_version": "v1",
+  "pipeline_runtime_sec": 12.283,
+  "insight_runtime_sec": 2.906,
+  "brief_runtime_sec": 9.284,
+  "insight_tokens": 4790,
+  "brief_tokens": 4562,
+  "verified_claims": 5,
+  "brief_validation_pass": true,
+  "campaign_briefs": 2,
+  "content_hooks": 6
+}

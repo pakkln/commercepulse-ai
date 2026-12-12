@@ -1,0 +1,66 @@
+{
+  "prompt_version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.2,
+  "runtime_sec": 2.723,
+  "input_tokens": 3750,
+  "output_tokens": 660,
+  "total_tokens": 4410,
+  "insights": [
+    {
+      "claim": "Free shipping vouchers demonstrate a significantly higher conversion rate compared to percentage-off vouchers.",
+      "category": "All",
+      "metric": "CVR",
+      "segment_a": "free_shipping",
+      "segment_b": "pct_off",
+      "value_a": 0.1037,
+      "value_b": 0.0813,
+      "lift": 0.2755,
+      "query_id": "q05_voucher"
+    },
+    {
+      "claim": "Lifestyle content using the 'review' style achieves a higher click-through rate than other styles.",
+      "category": "Lifestyle",
+      "metric": "CTR",
+      "segment_a": "review",
+      "segment_b": "other_styles",
+      "value_a": 0.0937,
+      "value_b": 0.0694,
+      "lift": 0.3501,
+      "query_id": "q06_lifestyle_style"
+    },
+    {
+      "claim": "Short-form video content (30s or less) drives a higher click-through rate compared to longer content.",
+      "category": "All",
+      "metric": "CTR",
+      "segment_a": "30s_or_less",
+      "segment_b": "over_30s",
+      "value_a": 0.0829,
+      "value_b": 0.066,
+      "lift": 0.2561,
+      "query_id": "q07_video_duration"
+    },
+    {
+      "claim": "Livestream content scheduled during evening slots generates higher average orders per content compared to other hours.",
+      "category": "All",
+      "metric": "orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071,
+      "query_id": "q04_livestream_slot"
+    },
+    {
+      "claim": "Fashion content using 'styling' techniques shows a higher conversion rate than 'showcase' style content.",
+      "category": "Fashion",
+      "metric": "CVR",
+      "segment_a": "styling",
+      "segment_b": "showcase",
+      "value_a": 0.1135,
+      "value_b": 0.0779,
+      "lift": 0.457,
+      "query_id": "q03_fashion_style"
+    }
+  ]
+}
