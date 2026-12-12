@@ -1,0 +1,66 @@
+{
+  "prompt_version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.2,
+  "runtime_sec": 2.909,
+  "input_tokens": 3497,
+  "output_tokens": 672,
+  "total_tokens": 4169,
+  "insights": [
+    {
+      "claim": "Free shipping vouchers significantly outperform percentage-off vouchers in conversion rate, driving higher customer intent.",
+      "category": "All",
+      "metric": "CVR",
+      "segment_a": "free_shipping",
+      "segment_b": "pct_off",
+      "value_a": 0.1037,
+      "value_b": 0.0813,
+      "lift": 0.2755,
+      "query_id": "q05_voucher"
+    },
+    {
+      "claim": "Short-form video content (30s or less) achieves a higher click-through rate compared to longer content, suggesting better engagement.",
+      "category": "All",
+      "metric": "CTR",
+      "segment_a": "30s_or_less",
+      "segment_b": "over_30s",
+      "value_a": 0.0829,
+      "value_b": 0.066,
+      "lift": 0.2561,
+      "query_id": "q07_video_duration"
+    },
+    {
+      "claim": "Review-style content in the Lifestyle category drives a substantially higher click-through rate than other content styles.",
+      "category": "Lifestyle",
+      "metric": "CTR",
+      "segment_a": "review",
+      "segment_b": "other_styles",
+      "value_a": 0.0937,
+      "value_b": 0.0694,
+      "lift": 0.3501,
+      "query_id": "q06_lifestyle_style"
+    },
+    {
+      "claim": "Livestreaming during evening hours results in higher average orders per content compared to other time slots.",
+      "category": "All",
+      "metric": "orders",
+      "segment_a": "evening",
+      "segment_b": "other_hours",
+      "value_a": 43.44,
+      "value_b": 27.03,
+      "lift": 0.6071,
+      "query_id": "q04_livestream_slot"
+    },
+    {
+      "claim": "Styling-focused fashion content yields a higher conversion rate than other fashion content styles like unboxing or reviews.",
+      "category": "Fashion",
+      "metric": "CVR",
+      "segment_a": "styling",
+      "segment_b": "unboxing",
+      "value_a": 0.1135,
+      "value_b": 0.0812,
+      "lift": 0.3978,
+      "query_id": "q03_fashion_style"
+    }
+  ]
+}
