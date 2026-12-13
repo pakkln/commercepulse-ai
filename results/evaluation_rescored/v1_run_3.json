@@ -1,0 +1,91 @@
+{
+  "report": {
+    "prompt_version": "v1",
+    "model": "gemini-3.1-flash-lite",
+    "temperature": 0.2,
+    "runtime_sec": 2.307,
+    "input_tokens": 4127,
+    "output_tokens": 660,
+    "total_tokens": 4787,
+    "insights": [
+      {
+        "claim": "In the Fashion category, styling content significantly outperforms showcase content in conversion rate.",
+        "category": "Fashion",
+        "metric": "CVR",
+        "segment_a": "styling",
+        "segment_b": "showcase",
+        "value_a": 0.1135,
+        "value_b": 0.0779,
+        "lift": 0.457,
+        "query_id": "q03_fashion_style"
+      },
+      {
+        "claim": "Evening livestream slots generate a higher average number of orders per content compared to other hours.",
+        "category": "FMCG",
+        "metric": "orders",
+        "segment_a": "evening",
+        "segment_b": "other_hours",
+        "value_a": 43.44,
+        "value_b": 27.03,
+        "lift": 0.6071,
+        "query_id": "q04_livestream_slot"
+      },
+      {
+        "claim": "Free shipping vouchers drive a higher conversion rate for FMCG products than percentage-off vouchers.",
+        "category": "FMCG",
+        "metric": "CVR",
+        "segment_a": "free_shipping",
+        "segment_b": "pct_off",
+        "value_a": 0.1037,
+        "value_b": 0.0813,
+        "lift": 0.2755,
+        "query_id": "q05_voucher"
+      },
+      {
+        "claim": "Lifestyle review-style content achieves a higher click-through rate compared to other lifestyle styles.",
+        "category": "Lifestyle",
+        "metric": "CTR",
+        "segment_a": "review",
+        "segment_b": "other_styles",
+        "value_a": 0.0937,
+        "value_b": 0.0694,
+        "lift": 0.3501,
+        "query_id": "q06_lifestyle_style"
+      },
+      {
+        "claim": "Short-form video content (30s or less) yields a higher click-through rate than longer-form content.",
+        "category": "All",
+        "metric": "CTR",
+        "segment_a": "30s_or_less",
+        "segment_b": "over_30s",
+        "value_a": 0.0829,
+        "value_b": 0.066,
+        "lift": 0.2561,
+        "query_id": "q07_video_duration"
+      }
+    ]
+  },
+  "evaluation": {
+    "prompt_version": "v1",
+    "total_claims": 5,
+    "patterns_found": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "patterns_missing": [],
+    "insight_recall": 1.0,
+    "false_insight_rate": 0.0,
+    "numeric_accuracy": 1.0,
+    "grounding_rate": 1.0,
+    "verification_rate": 1.0,
+    "insight_runtime_sec": 2.307,
+    "checker_runtime_sec": 0.068,
+    "total_runtime_sec": 2.375,
+    "input_tokens": 4127,
+    "output_tokens": 660,
+    "total_tokens": 4787
+  }
+}

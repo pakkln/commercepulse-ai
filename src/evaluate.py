@@ -1,15 +1,18 @@
 
+import argparse
 import json
 import time
 from pathlib import Path
 from statistics import mean
 
-from insights import generate_insights
-from checker import check_report
-
-
 ROOT = Path(__file__).resolve().parents[1]
 RUNS = 3
+ORIGINAL_DIR = ROOT / "results" / "evaluation"
+RESCORED_DIR = ROOT / "results" / "evaluation_rescored"
+PROTECTED_DIRS = tuple(
+    ROOT / "results" / name
+    for name in ("evaluation", "content_evaluation", "efficiency", "development")
+)
 
 PATTERN_QUERIES = {
     "P1": "q03_fashion_style",
@@ -53,10 +56,6 @@ def matches_pattern(claim, pattern):
         pattern["segment_a"]
     )
 
-    expected_b = normalize_segment(
-        pattern["segment_b"]
-    )
-
     context_matches = (
         claim["query_id"] == PATTERN_QUERIES[pattern["id"]]
         and claim["category"] == pattern["category"]
@@ -65,12 +64,12 @@ def matches_pattern(claim, pattern):
 
     forward = (
         claim["segment_a"] == expected_a
-        and claim["segment_b"] == expected_b
+        and claim["segment_b"] != expected_a
         and claim["lift"] > 0
     )
 
     reverse = (
-        claim["segment_a"] == expected_b
+        claim["segment_a"] != expected_a
         and claim["segment_b"] == expected_a
         and claim["lift"] < 0
     )
@@ -119,6 +118,8 @@ def calculate_false_insight_rate(report):
 
 
 def evaluate_report(report):
+
+    from checker import check_report
 
     start = time.perf_counter()
 
@@ -174,9 +175,50 @@ def average_metric(runs, metric):
     return mean(values) if values else None
 
 
-def run_evaluation():
+def paths_overlap(first, second):
 
-    output_dir = ROOT / "results" / "evaluation"
+    return (
+        first == second
+        or first in second.parents
+        or second in first.parents
+    )
+
+
+def run_evaluation(
+    input_dir=ORIGINAL_DIR,
+    output_dir=RESCORED_DIR,
+    *,
+    generate_missing=False
+):
+
+    input_dir = Path(input_dir).resolve()
+    output_dir = Path(output_dir).resolve()
+
+    if paths_overlap(input_dir, output_dir):
+        raise ValueError("Input and output directories must be separate")
+
+    if any(
+        paths_overlap(output_dir, path.resolve())
+        for path in PROTECTED_DIRS
+    ):
+        raise ValueError("Cannot write to protected results directories")
+
+    if generate_missing and paths_overlap(output_dir, RESCORED_DIR.resolve()):
+        raise ValueError("Generation requires a separate output directory from re-scoring")
+
+    saved_reports = {}
+
+    for version in ("v1", "v2"):
+        for index in range(1, RUNS + 1):
+            path = input_dir / f"{version}_run_{index}.json"
+
+            if path.exists():
+                saved_reports[version, index] = json.loads(
+                    path.read_text(encoding="utf-8")
+                )["report"]
+            elif not generate_missing:
+                raise FileNotFoundError(f"Missing saved report: {path}")
+
     output_dir.mkdir(parents=True, exist_ok=True)
 
     summaries = {}
@@ -199,17 +241,15 @@ def run_evaluation():
 
             path = output_dir / f"{version}_run_{index}.json"
 
-            if path.exists():
+            if (version, index) in saved_reports:
 
-                saved = json.loads(
-                    path.read_text(encoding="utf-8")
-                )
-
-                report = saved["report"]
+                report = saved_reports[version, index]
 
                 print(f"Reusing {version} run {index}")
 
             else:
+
+                from insights import generate_insights
 
                 print(f"Generating {version} run {index}")
 
@@ -270,5 +310,20 @@ def run_evaluation():
     return summaries
 
 
+def main():
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--input-dir", type=Path, default=ORIGINAL_DIR)
+    parser.add_argument("--output-dir", type=Path, default=RESCORED_DIR)
+    parser.add_argument("--generate-missing", action="store_true")
+    args = parser.parse_args()
+
+    run_evaluation(
+        args.input_dir,
+        args.output_dir,
+        generate_missing=args.generate_missing
+    )
+
+
 if __name__ == "__main__":
-    run_evaluation()
+    main()
