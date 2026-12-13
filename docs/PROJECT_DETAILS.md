@@ -453,30 +453,26 @@ Structured grounding does not establish full natural-language entailment.
 
 ### 8.5 Prompt Comparison Results
 
-| Metric | Prompt v1 | Prompt v2 |
-|---|---:|---:|
-| Verified pattern recall | 93.33% | 86.67% |
-| Decoy claim rate | 0% | 0% |
-| Numeric accuracy | 100% | 100% |
-| Structured grounding | 100% | 100% |
-| Mean runtime | 2.721 s | 3.173 s |
-| Mean token usage | 4,784 | 5,037 |
+| Metric | Original v1 | Original v2 | Corrected v1 | Corrected v2 |
+|---|---:|---:|---:|---:|
+| Verified pattern recall | 93.33% | 86.67% | 100% | 100% |
+| Decoy claim rate | 0% | 0% | 0% | 0% |
+| Numeric accuracy | 100% | 100% | 100% | 100% |
+| Structured grounding | 100% | 100% | 100% | 100% |
 
-Individual pattern recall results:
+Original and corrected scoring rules use the same saved model outputs. The original rule incorrectly excluded valid free-shipping comparisons against fixed discounts. Both prompts have equal corrected recall; v1 remains the default because it used fewer tokens and less observed runtime. See the [generated comparison](../results/eval_table.md) for timings and scoring details.
 
-| Run | Prompt v1 | Prompt v2 |
-|---|---:|---:|
-| 1 | 4/5 | 4/5 |
-| 2 | 5/5 | 5/5 |
-| 3 | 5/5 | 4/5 |
+Individual pattern recall results, original scoring rule versus corrected scoring rule:
 
-Prompt v1 identified 14 out of 15 cumulative pattern opportunities, compared with 13 out of 15 for v2.
+| Run | Original v1 | Original v2 | Corrected v1 | Corrected v2 |
+|---|---:|---:|---:|---:|
+| 1 | 4/5 | 4/5 | 5/5 | 5/5 |
+| 2 | 5/5 | 5/5 | 5/5 | 5/5 |
+| 3 | 5/5 | 4/5 | 5/5 | 5/5 |
 
-The FMCG voucher relationship was missed in incomplete runs.
+The original scoring rule counted 14/15 and 13/15 pattern opportunities for v1 and v2 respectively. Under corrected scoring, both achieved 15/15. The FMCG voucher claims were present and verified; the scoring rule incorrectly rejected their baseline. No new model outputs were generated.
 
-Despite its simpler instructions, v1 achieved higher observed recall while using fewer tokens and less time. It was therefore selected as the prototype's default prompt configuration.
-
-The small number of runs does not establish general superiority or statistical significance.
+The original evaluation is preserved in `results/evaluation/`; corrected results are in `results/evaluation_rescored/`. Model-generation timings and token counts are reused, while checker runtime is measured again. The small number of runs does not establish general superiority or statistical significance.
 
 ### 8.6 M5 — Human Content Quality
 

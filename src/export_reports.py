@@ -150,37 +150,49 @@ def export_brief():
     save("sample_brief.md", "\n".join(lines))
 
 
+def prompt_comparison(original, rescored):
+    lines = [
+        "| Metric | Original v1 | Original v2 | Corrected v1 | Corrected v2 |",
+        "|---|---:|---:|---:|---:|"
+    ]
+    groups = [
+        summary[version]["mean_metrics"]
+        for summary in (original, rescored)
+        for version in ("v1", "v2")
+    ]
+    metrics = [
+        ("M1 — Verified pattern recall", "insight_recall", ".2%", ""),
+        ("M2 — Decoy claim rate", "false_insight_rate", ".2%", ""),
+        ("M3 — Numeric accuracy", "numeric_accuracy", ".2%", ""),
+        ("M4 — Structured grounding", "grounding_rate", ".2%", ""),
+        ("Mean runtime", "total_runtime_sec", ".3f", " s"),
+        ("Mean tokens", "total_tokens", ".0f", "")
+    ]
+    for label, key, spec, suffix in metrics:
+        values = [f"{group[key]:{spec}}{suffix}" for group in groups]
+        lines.append("| " + " | ".join([label, *values]) + " |")
+    return lines
+
+
 def export_metrics():
 
     experiment = load("evaluation/summary.json")
+    rescored = load("evaluation_rescored/summary.json")
     content = load("content_evaluation/summary.json")
     efficiency = load("efficiency/summary.json")
-
-    v1 = experiment["v1"]["mean_metrics"]
-    v2 = experiment["v2"]["mean_metrics"]
 
     lines = [
         "# Evaluation Results",
         "",
-        "| Metric | Prompt v1 | Prompt v2 |",
-        "|---|---:|---:|"
-    ]
-
-    metrics = [
-        ("M1 — Verified pattern recall", "insight_recall"),
-        ("M2 — Decoy claim rate", "false_insight_rate"),
-        ("M3 — Numeric accuracy", "numeric_accuracy"),
-        ("M4 — Structured grounding", "grounding_rate")
-    ]
-
-    for label, key in metrics:
-        lines.append(
-            f"| {label} | {v1[key]:.2%} | {v2[key]:.2%} |"
-        )
-
-    lines.extend([
-        f"| Mean runtime | {v1['total_runtime_sec']:.3f} s | {v2['total_runtime_sec']:.3f} s |",
-        f"| Mean tokens | {v1['total_tokens']:.0f} | {v2['total_tokens']:.0f} |",
+        "Original scoring rule vs corrected scoring rule (same saved model outputs).",
+        "",
+        *prompt_comparison(experiment, rescored),
+        "",
+        "The original rule rejected valid free_shipping versus fixed_off comparisons. "
+        "The corrected rule accepts a different baseline for the planted segment when "
+        "the direction and structured evidence match.",
+        "Re-scoring re-runs the SQL checker, so checker runtime can differ; "
+        "model-generation timings and token counts are reused.",
         "",
         "| Content and efficiency metrics | Result |",
         "|---|---:|",
@@ -201,7 +213,7 @@ def export_metrics():
         "- Efficiency compares one assisted manual report with one automated run.",
         "- Automated runtime excludes human review.",
         "- All data is synthetic."
-    ])
+    ]
 
     save("eval_table.md", "\n".join(lines))
 

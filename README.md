@@ -29,12 +29,14 @@ flowchart TD
 
 ## Evaluation Results
 
-| Metric | Prompt v1 | Prompt v2 |
-|---|---:|---:|
-| Verified pattern recall | 93.33% | 86.67% |
-| Decoy claim rate | 0% | 0% |
-| Numeric accuracy | 100% | 100% |
-| Structured grounding | 100% | 100% |
+| Metric | Original v1 | Original v2 | Corrected v1 | Corrected v2 |
+|---|---:|---:|---:|---:|
+| Verified pattern recall | 93.33% | 86.67% | 100% | 100% |
+| Decoy claim rate | 0% | 0% | 0% | 0% |
+| Numeric accuracy | 100% | 100% | 100% | 100% |
+| Structured grounding | 100% | 100% | 100% | 100% |
+
+Original and corrected scoring rules use the same saved model outputs. The original rule incorrectly excluded valid free-shipping comparisons against fixed discounts. Both prompts have equal corrected recall; v1 remains the default because it used fewer tokens and less observed runtime. See the [generated comparison](results/eval_table.md) for timings and scoring details.
 
 | Additional Evaluation | Result |
 |---|---:|
