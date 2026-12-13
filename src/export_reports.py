@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
+TIME_REDUCTION_LABEL = "Observed time reduction (illustrative, single run per workflow, excludes automated review)"
 
 
 def load(path):
@@ -150,47 +151,101 @@ def export_brief():
     save("sample_brief.md", "\n".join(lines))
 
 
+def prompt_comparison(original, rescored):
+    lines = [
+        "| Metric | Original v1 | Original v2 | Corrected v1 | Corrected v2 |",
+        "|---|---:|---:|---:|---:|"
+    ]
+    groups = [
+        summary[version]["mean_metrics"]
+        for summary in (original, rescored)
+        for version in ("v1", "v2")
+    ]
+    metrics = [
+        ("M1 — Verified pattern recall", "insight_recall", ".2%", ""),
+        ("M2 — Decoy claim rate", "false_insight_rate", ".2%", ""),
+        ("M3 — Numeric accuracy", "numeric_accuracy", ".2%", ""),
+        ("M4 — Structured grounding", "grounding_rate", ".2%", ""),
+        ("Mean runtime", "total_runtime_sec", ".3f", " s"),
+        ("Mean tokens", "total_tokens", ".0f", "")
+    ]
+    for label, key, spec, suffix in metrics:
+        values = [f"{group[key]:{spec}}{suffix}" for group in groups]
+        lines.append("| " + " | ".join([label, *values]) + " |")
+    return lines
+
+
+def dashboard_recall_rows(original, rescored):
+    return [
+        {
+            "Metric": f"M1 — Verified pattern recall ({label} scoring rule)",
+            "Result": " / ".join(
+                f"{version}: {summary[version]['mean_metrics']['insight_recall']:.2%}"
+                for version in ("v1", "v2")
+            )
+        }
+        for label, summary in (("original", original), ("corrected", rescored))
+    ]
+
+
+def criterion_rows(content):
+
+    rows = []
+    for criterion, metrics in content["criterion_agreement"].items():
+        value = metrics["pearson_correlation"]
+        correlation_label = (
+            metrics["correlation_note"] if value is None else f"{value:.3f}"
+        )
+        rows.append((
+            criterion,
+            f"{content['human_criterion_means'][criterion]:.2f}",
+            f"{content['judge_criterion_means'][criterion]:.2f}",
+            f"{metrics['exact_match_rate']:.2%}",
+            f"{metrics['within_one_point_rate']:.2%}",
+            f"{metrics['mean_signed_difference']:+.2f}",
+            correlation_label
+        ))
+    return rows
+
+
 def export_metrics():
 
     experiment = load("evaluation/summary.json")
+    rescored = load("evaluation_rescored/summary.json")
     content = load("content_evaluation/summary.json")
+    corrected_content = load("content_evaluation_v2/summary.json")
     efficiency = load("efficiency/summary.json")
-
-    v1 = experiment["v1"]["mean_metrics"]
-    v2 = experiment["v2"]["mean_metrics"]
 
     lines = [
         "# Evaluation Results",
         "",
-        "| Metric | Prompt v1 | Prompt v2 |",
-        "|---|---:|---:|"
-    ]
-
-    metrics = [
-        ("M1 — Verified pattern recall", "insight_recall"),
-        ("M2 — Decoy claim rate", "false_insight_rate"),
-        ("M3 — Numeric accuracy", "numeric_accuracy"),
-        ("M4 — Structured grounding", "grounding_rate")
-    ]
-
-    for label, key in metrics:
-        lines.append(
-            f"| {label} | {v1[key]:.2%} | {v2[key]:.2%} |"
-        )
-
-    lines.extend([
-        f"| Mean runtime | {v1['total_runtime_sec']:.3f} s | {v2['total_runtime_sec']:.3f} s |",
-        f"| Mean tokens | {v1['total_tokens']:.0f} | {v2['total_tokens']:.0f} |",
+        "Original scoring rule vs corrected scoring rule (same saved model outputs).",
+        "",
+        *prompt_comparison(experiment, rescored),
+        "",
+        "The original rule rejected valid free_shipping versus fixed_off comparisons. "
+        "The corrected rule accepts a different baseline for the planted segment when "
+        "the direction and structured evidence match.",
+        "Re-scoring re-runs the SQL checker, so checker runtime can differ; "
+        "model-generation timings and token counts are reused.",
         "",
         "| Content and efficiency metrics | Result |",
         "|---|---:|",
         f"| M5 — Human quality | {content['human_quality_score']:.2f}/5 |",
-        f"| M6 — Human-LLM agreement | {content['human_llm_agreement']:.2%} |",
+        f"| M6 — Human-LLM agreement (original average-score rule) | {content['human_llm_agreement']:.2%} |",
         f"| Automated runtime | {efficiency['pipeline_runtime_sec']:.3f} s |",
         f"| Assisted manual runtime | {efficiency['manual_runtime_sec']:.3f} s |",
-        f"| Observed time reduction | {efficiency['time_reduction_percent']:.2f}% |",
+        f"| {TIME_REDUCTION_LABEL} | {efficiency['time_reduction_percent']:.2f}% |",
         f"| Tokens per benchmark run | {efficiency['total_tokens']:,} |",
         "| API cost | 0 — Gemini free-tier usage |",
+        "",
+        "## M6 — Per-criterion agreement (same saved scores)",
+        "",
+        "| Criterion | Human mean | Judge mean | Exact match | Within one point | Judge minus human | Pearson r |",
+        "|---|---:|---:|---:|---:|---:|---|",
+        *["| " + " | ".join(row) + " |" for row in criterion_rows(corrected_content)],
+        "",
+        "Positive signed differences indicate judge leniency; constant scores make correlation undefined.",
         "",
         "## Methodology",
         "",
@@ -201,7 +256,7 @@ def export_metrics():
         "- Efficiency compares one assisted manual report with one automated run.",
         "- Automated runtime excludes human review.",
         "- All data is synthetic."
-    ])
+    ]
 
     save("eval_table.md", "\n".join(lines))
 

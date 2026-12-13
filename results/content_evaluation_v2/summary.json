@@ -1,0 +1,431 @@
+{
+  "sample_count": 20,
+  "human_quality_score": 4.3,
+  "llm_quality_score": 4.725,
+  "human_llm_agreement": 0.95,
+  "mean_absolute_difference": 0.5,
+  "human_criterion_means": {
+    "factual": 4.65,
+    "alignment": 4.1,
+    "natural_thai": 3.85,
+    "actionability": 4.6
+  },
+  "judge_criterion_means": {
+    "factual": 4.7,
+    "alignment": 4.55,
+    "natural_thai": 5,
+    "actionability": 4.65
+  },
+  "individual_scores": [
+    {
+      "sample_id": "S01",
+      "human": {
+        "factual": 5,
+        "alignment": 4,
+        "natural_thai": 3,
+        "actionability": 4
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 4,
+      "judge_average": 5,
+      "absolute_difference": 1,
+      "agreement": true
+    },
+    {
+      "sample_id": "S02",
+      "human": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 4,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 4.75,
+      "judge_average": 5,
+      "absolute_difference": 0.25,
+      "agreement": true
+    },
+    {
+      "sample_id": "S03",
+      "human": {
+        "factual": 4,
+        "alignment": 3,
+        "natural_thai": 3,
+        "actionability": 3
+      },
+      "judge": {
+        "factual": 4,
+        "alignment": 3,
+        "natural_thai": 5,
+        "actionability": 4
+      },
+      "human_average": 3.25,
+      "judge_average": 4,
+      "absolute_difference": 0.75,
+      "agreement": true
+    },
+    {
+      "sample_id": "S04",
+      "human": {
+        "factual": 5,
+        "alignment": 4,
+        "natural_thai": 4,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 4.5,
+      "judge_average": 5,
+      "absolute_difference": 0.5,
+      "agreement": true
+    },
+    {
+      "sample_id": "S05",
+      "human": {
+        "factual": 4,
+        "alignment": 4,
+        "natural_thai": 4,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 4,
+        "natural_thai": 5,
+        "actionability": 4
+      },
+      "human_average": 4.25,
+      "judge_average": 4.5,
+      "absolute_difference": 0.25,
+      "agreement": true
+    },
+    {
+      "sample_id": "S06",
+      "human": {
+        "factual": 5,
+        "alignment": 4,
+        "natural_thai": 4,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 4.5,
+      "judge_average": 5,
+      "absolute_difference": 0.5,
+      "agreement": true
+    },
+    {
+      "sample_id": "S07",
+      "human": {
+        "factual": 4,
+        "alignment": 3,
+        "natural_thai": 3,
+        "actionability": 4
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 3.5,
+      "judge_average": 5,
+      "absolute_difference": 1.5,
+      "agreement": false
+    },
+    {
+      "sample_id": "S08",
+      "human": {
+        "factual": 4,
+        "alignment": 4,
+        "natural_thai": 3,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 4,
+      "judge_average": 5,
+      "absolute_difference": 1,
+      "agreement": true
+    },
+    {
+      "sample_id": "S09",
+      "human": {
+        "factual": 4,
+        "alignment": 2,
+        "natural_thai": 3,
+        "actionability": 3
+      },
+      "judge": {
+        "factual": 3,
+        "alignment": 3,
+        "natural_thai": 5,
+        "actionability": 4
+      },
+      "human_average": 3,
+      "judge_average": 3.75,
+      "absolute_difference": 0.75,
+      "agreement": true
+    },
+    {
+      "sample_id": "S10",
+      "human": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 5,
+      "judge_average": 5,
+      "absolute_difference": 0,
+      "agreement": true
+    },
+    {
+      "sample_id": "S11",
+      "human": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 4,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 4.75,
+      "judge_average": 5,
+      "absolute_difference": 0.25,
+      "agreement": true
+    },
+    {
+      "sample_id": "S12",
+      "human": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 4,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 4.75,
+      "judge_average": 5,
+      "absolute_difference": 0.25,
+      "agreement": true
+    },
+    {
+      "sample_id": "S13",
+      "human": {
+        "factual": 5,
+        "alignment": 4,
+        "natural_thai": 3,
+        "actionability": 3
+      },
+      "judge": {
+        "factual": 3,
+        "alignment": 3,
+        "natural_thai": 5,
+        "actionability": 3
+      },
+      "human_average": 3.75,
+      "judge_average": 3.5,
+      "absolute_difference": 0.25,
+      "agreement": true
+    },
+    {
+      "sample_id": "S14",
+      "human": {
+        "factual": 5,
+        "alignment": 4,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 4.75,
+      "judge_average": 5,
+      "absolute_difference": 0.25,
+      "agreement": true
+    },
+    {
+      "sample_id": "S15",
+      "human": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 5,
+      "judge_average": 5,
+      "absolute_difference": 0,
+      "agreement": true
+    },
+    {
+      "sample_id": "S16",
+      "human": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 5,
+      "judge_average": 5,
+      "absolute_difference": 0,
+      "agreement": true
+    },
+    {
+      "sample_id": "S17",
+      "human": {
+        "factual": 4,
+        "alignment": 4,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 4.5,
+      "judge_average": 5,
+      "absolute_difference": 0.5,
+      "agreement": true
+    },
+    {
+      "sample_id": "S18",
+      "human": {
+        "factual": 5,
+        "alignment": 4,
+        "natural_thai": 4,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 4.5,
+      "judge_average": 5,
+      "absolute_difference": 0.5,
+      "agreement": true
+    },
+    {
+      "sample_id": "S19",
+      "human": {
+        "factual": 5,
+        "alignment": 4,
+        "natural_thai": 3,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 4,
+        "alignment": 3,
+        "natural_thai": 5,
+        "actionability": 3
+      },
+      "human_average": 4.25,
+      "judge_average": 3.75,
+      "absolute_difference": 0.5,
+      "agreement": true
+    },
+    {
+      "sample_id": "S20",
+      "human": {
+        "factual": 4,
+        "alignment": 4,
+        "natural_thai": 3,
+        "actionability": 5
+      },
+      "judge": {
+        "factual": 5,
+        "alignment": 5,
+        "natural_thai": 5,
+        "actionability": 5
+      },
+      "human_average": 4,
+      "judge_average": 5,
+      "absolute_difference": 1,
+      "agreement": true
+    }
+  ],
+  "criterion_agreement": {
+    "factual": {
+      "exact_match_rate": 0.6,
+      "within_one_point_rate": 0.95,
+      "mean_signed_difference": 0.05,
+      "pearson_correlation": 0.14734312783348064,
+      "correlation_note": null
+    },
+    "alignment": {
+      "exact_match_rate": 0.4,
+      "within_one_point_rate": 0.95,
+      "mean_signed_difference": 0.45,
+      "pearson_correlation": 0.5581786267495286,
+      "correlation_note": null
+    },
+    "natural_thai": {
+      "exact_match_rate": 0.25,
+      "within_one_point_rate": 0.6,
+      "mean_signed_difference": 1.15,
+      "pearson_correlation": null,
+      "correlation_note": "undefined: judge gave constant scores"
+    },
+    "actionability": {
+      "exact_match_rate": 0.7,
+      "within_one_point_rate": 0.95,
+      "mean_signed_difference": 0.05,
+      "pearson_correlation": 0.5411384689138675,
+      "correlation_note": null
+    }
+  }
+}

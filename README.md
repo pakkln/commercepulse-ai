@@ -29,21 +29,26 @@ flowchart TD
 
 ## Evaluation Results
 
-| Metric | Prompt v1 | Prompt v2 |
-|---|---:|---:|
-| Verified pattern recall | 93.33% | 86.67% |
-| Decoy claim rate | 0% | 0% |
-| Numeric accuracy | 100% | 100% |
-| Structured grounding | 100% | 100% |
+| Metric | Original v1 | Original v2 | Corrected v1 | Corrected v2 |
+|---|---:|---:|---:|---:|
+| Verified pattern recall | 93.33% | 86.67% | 100% | 100% |
+| Decoy claim rate | 0% | 0% | 0% | 0% |
+| Numeric accuracy | 100% | 100% | 100% | 100% |
+| Structured grounding | 100% | 100% | 100% | 100% |
+
+Original and corrected scoring rules use the same saved model outputs. The original rule incorrectly excluded valid free-shipping comparisons against fixed discounts. Both prompts have equal corrected recall; v1 remains the default because it used fewer tokens and less observed runtime. See the [generated comparison](results/eval_table.md) for timings and scoring details.
 
 | Additional Evaluation | Result |
 |---|---:|
 | Claim checker tests | 8/8 passed |
 | Human content quality | 4.30/5 |
-| Human–LLM agreement | 95% |
-| Automated pipeline runtime | 12.283 s |
+| Human–LLM agreement (original average-score rule) | 95% |
+| Natural Thai (per criterion) | 25% exact; 60% within one point; judge constant at 5/5 |
+| Automated pipeline runtime (single run, excludes review) | 12.283 s |
 
-Evaluated across six insight-generation runs and 20 bilingual content samples.
+Efficiency is illustrative: one assisted manual run (1,530.691 s) compared with one automated run (12.283 s). Automated timing excludes human review and approval; this is not a controlled productivity or equivalent-quality comparison.
+
+Evaluated across six insight-generation runs and 20 bilingual content samples. The original 95% agreement is not objective accuracy; natural Thai correlation is undefined because the judge gave constant scores. See the [per-criterion results](results/eval_table.md).
 
 ## Dataset & Tech Stack
 
@@ -69,6 +74,25 @@ python app.py
 
 Use saved benchmark mode for offline demonstrations. Live generation requires a Gemini API key configured in `.env`.
 
+## Tests
+
+From the repository root, with the virtual environment active:
+
+```bash
+pip install -r requirements-dev.txt
+env -u GEMINI_API_KEY pytest -q
+```
+
+GitHub Actions is configured to generate the synthetic database and run pytest on pushes and pull requests without API secrets. The offline evaluation commands reuse the saved reports and scores:
+
+```bash
+python src/evaluate.py
+python src/evaluate_content.py summarize
+python -c "from src.export_reports import export_metrics; export_metrics()"
+```
+
+Original evaluation artifacts are retained. Re-scoring writes to separate directories; see the technical documentation for their provenance.
+
 ## Documentation & Outputs
 
 - [Technical documentation](docs/PROJECT_DETAILS.md)
@@ -78,10 +102,12 @@ Use saved benchmark mode for offline demonstrations. Live generation requires a 
 
 ## Limitations
 
-This independent prototype uses synthetic data and limited evaluation samples. Verification covers structured claims, not complete natural-language meaning. Results do not establish real-world commercial impact.
+This independent prototype uses synthetic data and limited evaluation samples. The category shares describe DBD-supported Shopee sellers, not the full Shopee marketplace. Verification covers structured claims, not complete natural-language meaning. Results do not establish real-world commercial impact.
 
 
 ## Dashboard
+
+Screenshots show an earlier interface version; current scoring labels and saved-mode controls are updated in the running app.
 
 ![CommercePulse AI Dashboard](docs/images/overview.png)
 

@@ -1,13 +1,11 @@
 
-import os
 import json
 import sys
 import time
 
 from pathlib import Path
 from collections import Counter
-from dotenv import load_dotenv
-from google import genai
+from config import get_client, generate_content
 
 from catalog import collect_catalog
 from schemas import BriefReport
@@ -18,7 +16,6 @@ from insights import MODEL, save_report
 
 ROOT = Path(__file__).resolve().parents[1]
 
-load_dotenv(ROOT / ".env")
 
 
 def collect_verified_insights(checked_report):
@@ -209,11 +206,10 @@ def generate_brief(checked_report):
         )
     )
 
-    client = genai.Client(
-        api_key=os.environ["GEMINI_API_KEY"]
-    )
+    client = get_client()
 
-    response = client.models.generate_content(
+    response = generate_content(
+        client,
         model=MODEL,
         contents=full_prompt,
         config={

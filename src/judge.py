@@ -1,12 +1,10 @@
 
-import os
 import json
 
 from pathlib import Path
 from typing import Annotated
 from pydantic import BaseModel, Field
-from dotenv import load_dotenv
-from google import genai
+from config import get_client, generate_content
 
 from insights import MODEL
 
@@ -14,7 +12,6 @@ from insights import MODEL
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results/content_evaluation"
 
-load_dotenv(ROOT / ".env")
 
 Score = Annotated[int, Field(ge=1, le=5, strict=True)]
 
@@ -44,9 +41,7 @@ def run_judge():
         ROOT / "prompts/judge.md"
     ).read_text(encoding="utf-8")
 
-    client = genai.Client(
-        api_key=os.environ["GEMINI_API_KEY"]
-    )
+    client = None
 
     all_scores = []
 
@@ -69,6 +64,9 @@ def run_judge():
 
         else:
 
+            if client is None:
+                client = get_client()
+
             print(f"Evaluating batch {batch_number}")
 
             prompt = (
@@ -81,7 +79,8 @@ def run_judge():
                 )
             )
 
-            response = client.models.generate_content(
+            response = generate_content(
+                client,
                 model=MODEL,
                 contents=prompt,
                 config={

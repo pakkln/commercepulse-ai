@@ -1,19 +1,14 @@
 
 import csv
 import json
-import sys
+import argparse
 
 from pathlib import Path
-from statistics import mean
-
-from brief import generate_brief
-from checker import check_report
-from catalog import collect_catalog
-
+from statistics import correlation, mean
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results" / "content_evaluation"
-OUT.mkdir(parents=True, exist_ok=True)
+RESCORED_OUT = ROOT / "results" / "content_evaluation_v2"
 
 CRITERIA = [
     "factual",
@@ -39,6 +34,12 @@ def load_json(path):
 
 
 def prepare_samples():
+
+    from brief import generate_brief
+    from checker import check_report
+    from catalog import collect_catalog
+
+    OUT.mkdir(parents=True, exist_ok=True)
 
     source = load_json(
         ROOT / "results/evaluation/v1_run_2.json"
@@ -138,6 +139,27 @@ def prepare_samples():
     print(f"\nPrepared {len(selected)} evaluation samples")
 
 
+def criterion_agreement(human, judge):
+
+    differences = [j - h for h, j in zip(human, judge)]
+    constant = []
+    if len(set(human)) == 1:
+        constant.append("human")
+    if len(set(judge)) == 1:
+        constant.append("judge")
+
+    return {
+        "exact_match_rate": mean(d == 0 for d in differences),
+        "within_one_point_rate": mean(abs(d) <= 1 for d in differences),
+        "mean_signed_difference": mean(differences),
+        "pearson_correlation": None if constant else correlation(human, judge),
+        "correlation_note": (
+            "undefined: " + " and ".join(constant) + " gave constant scores"
+            if constant else None
+        )
+    }
+
+
 def summarize():
 
     samples = load_json(OUT / "samples.json")
@@ -153,7 +175,7 @@ def summarize():
         sample["sample_id"] for sample in samples
     }
 
-    if len(human) != 20 or len(judge) != 20:
+    if len(samples) != 20 or len(expected_ids) != 20 or len(human) != 20 or len(judge) != 20:
         raise ValueError("Exactly 20 scores required")
 
     human_map = {
@@ -233,24 +255,38 @@ def summarize():
         "individual_scores": detailed
     }
 
-    save_json(OUT / "summary.json", result)
+    result["criterion_agreement"] = {
+        c: criterion_agreement(
+            [row["human"][c] for row in detailed],
+            [row["judge"][c] for row in detailed]
+        )
+        for c in CRITERIA
+    }
 
+    if RESCORED_OUT.resolve() != ROOT.resolve() / "results" / "content_evaluation_v2":
+        raise ValueError("Content evaluation output directory must not be redirected")
+    if (RESCORED_OUT / "summary.json").is_symlink():
+        raise ValueError("Content evaluation summary must not be redirected")
+    RESCORED_OUT.mkdir(parents=True, exist_ok=True)
+    save_json(RESCORED_OUT / "summary.json", result)
     print(json.dumps(
         result,
         indent=2,
         ensure_ascii=False
     ))
+    return result
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser()
+    parser.add_argument("mode", choices=('prepare', 'summarize'))
+    args = parser.parse_args(argv)
+    actions = {
+        "prepare": prepare_samples,
+        "summarize": summarize,
+    }
+    actions[args.mode]()
 
 
 if __name__ == "__main__":
-
-    mode = sys.argv[1]
-
-    if mode == "prepare":
-        prepare_samples()
-
-    elif mode == "summarize":
-        summarize()
-
-    else:
-        raise ValueError("Use prepare or summarize")
+    main()

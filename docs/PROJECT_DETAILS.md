@@ -354,7 +354,7 @@ Only verified structured evidence is supplied to the campaign brief generator.
 | Unsupported metric | Flag | Pass |
 | Duplicate comparison segment | Flag | Pass |
 
-All eight deterministic tests passed.
+All eight deterministic checker tests passed. They are parametrized in `tests/test_checker.py`; additional regression tests cover evaluation, report export, API error handling, CLI behavior and dashboard presentation. Run `pytest -q` from the repository root after installing `requirements-dev.txt`. The GitHub Actions workflow is configured to run the suite with synthetic data and no API secrets.
 
 ## 7. Campaign Brief and Content Generation
 
@@ -453,30 +453,26 @@ Structured grounding does not establish full natural-language entailment.
 
 ### 8.5 Prompt Comparison Results
 
-| Metric | Prompt v1 | Prompt v2 |
-|---|---:|---:|
-| Verified pattern recall | 93.33% | 86.67% |
-| Decoy claim rate | 0% | 0% |
-| Numeric accuracy | 100% | 100% |
-| Structured grounding | 100% | 100% |
-| Mean runtime | 2.721 s | 3.173 s |
-| Mean token usage | 4,784 | 5,037 |
+| Metric | Original v1 | Original v2 | Corrected v1 | Corrected v2 |
+|---|---:|---:|---:|---:|
+| Verified pattern recall | 93.33% | 86.67% | 100% | 100% |
+| Decoy claim rate | 0% | 0% | 0% | 0% |
+| Numeric accuracy | 100% | 100% | 100% | 100% |
+| Structured grounding | 100% | 100% | 100% | 100% |
 
-Individual pattern recall results:
+Original and corrected scoring rules use the same saved model outputs. The original rule incorrectly excluded valid free-shipping comparisons against fixed discounts. Both prompts have equal corrected recall; v1 remains the default because it used fewer tokens and less observed runtime. See the [generated comparison](../results/eval_table.md) for timings and scoring details.
 
-| Run | Prompt v1 | Prompt v2 |
-|---|---:|---:|
-| 1 | 4/5 | 4/5 |
-| 2 | 5/5 | 5/5 |
-| 3 | 5/5 | 4/5 |
+Individual pattern recall results, original scoring rule versus corrected scoring rule:
 
-Prompt v1 identified 14 out of 15 cumulative pattern opportunities, compared with 13 out of 15 for v2.
+| Run | Original v1 | Original v2 | Corrected v1 | Corrected v2 |
+|---|---:|---:|---:|---:|
+| 1 | 4/5 | 4/5 | 5/5 | 5/5 |
+| 2 | 5/5 | 5/5 | 5/5 | 5/5 |
+| 3 | 5/5 | 4/5 | 5/5 | 5/5 |
 
-The FMCG voucher relationship was missed in incomplete runs.
+The original scoring rule counted 14/15 and 13/15 pattern opportunities for v1 and v2 respectively. Under corrected scoring, both achieved 15/15. The FMCG voucher claims were present and verified; the scoring rule incorrectly rejected their baseline. No new model outputs were generated.
 
-Despite its simpler instructions, v1 achieved higher observed recall while using fewer tokens and less time. It was therefore selected as the prototype's default prompt configuration.
-
-The small number of runs does not establish general superiority or statistical significance.
+The original evaluation is preserved in `results/evaluation/`; corrected results are in `results/evaluation_rescored/`. Model-generation timings and token counts are reused, while checker runtime is measured again. The small number of runs does not establish general superiority or statistical significance.
 
 ### 8.6 M5 — Human Content Quality
 
@@ -519,10 +515,21 @@ M6 = Samples within one point / Total samples
 |---|---:|
 | Samples evaluated | 20 |
 | Samples meeting agreement threshold | 19 |
-| Human–LLM agreement | 95% |
+| Human–LLM agreement (original average-score rule) | 95% |
 | Mean absolute score difference | 0.50 |
 | Mean human score | 4.30 |
 | Mean LLM score | 4.725 |
+
+The corrected per-criterion analysis uses the same saved scores, without new API calls. The original aggregate agreement is retained above.
+
+| Criterion | Human mean | Judge mean | Exact match | Within one point | Judge minus human | Pearson r |
+|---|---:|---:|---:|---:|---:|---|
+| factual | 4.65 | 4.70 | 60.00% | 95.00% | +0.05 | 0.147 |
+| alignment | 4.10 | 4.55 | 40.00% | 95.00% | +0.45 | 0.558 |
+| natural_thai | 3.85 | 5.00 | 25.00% | 60.00% | +1.15 | undefined: judge gave constant scores |
+| actionability | 4.60 | 4.65 | 70.00% | 95.00% | +0.05 | 0.541 |
+
+Positive signed differences indicate judge leniency. Pearson correlation is undefined when either scorer assigns constant scores. These descriptive statistics use one human evaluator and 20 samples.
 
 The results reveal a notable discrepancy in Thai-language evaluation.
 
@@ -623,7 +630,7 @@ Two execution modes are available:
 
 **Live generation:** Executes the complete AI workflow using the selected insight prompt.
 
-**Saved benchmark:** Displays previously generated outputs and verifies saved claims against the local database without additional API requests.
+**Saved benchmark:** Displays previously generated outputs and verifies saved claims against the local database without additional API requests. The live prompt selector is disabled in this mode and enabled for live generation.
 
 The application is designed to run locally.
 
@@ -634,6 +641,10 @@ commercepulse-ai/
 ├── app.py
 ├── README.md
 ├── requirements.txt
+├── requirements-dev.txt
+├── pytest.ini
+├── .github/
+│   └── workflows/tests.yml
 ├── .env.example
 ├── .gitignore
 ├── data/
@@ -654,7 +665,9 @@ commercepulse-ai/
 │   ├── insights.py
 │   ├── query_registry.py
 │   ├── checker.py
-│   ├── test_checker.py
+│   ├── config.py
+│   ├── dashboard_state.py
+│   ├── test_api.py
 │   ├── catalog.py
 │   ├── brief.py
 │   ├── evaluate.py
@@ -662,18 +675,57 @@ commercepulse-ai/
 │   ├── judge.py
 │   ├── benchmark.py
 │   └── export_reports.py
+├── tests/
+│   ├── conftest.py
+│   ├── test_checker.py
+│   ├── test_evaluate.py
+│   ├── test_content_evaluation.py
+│   ├── test_export_reports.py
+│   ├── test_robustness.py
+│   └── test_dashboard_state.py
 ├── results/
+│   ├── development/
 │   ├── evaluation/
+│   ├── evaluation_rescored/
 │   ├── content_evaluation/
+│   ├── content_evaluation_v2/
 │   ├── efficiency/
+│   ├── insights_v1.json / insights_v2.json
+│   ├── checked_v1.json / checked_v2.json
+│   ├── brief_v2.json
+│   ├── manual_catalog.json
+│   ├── manual_evidence.json / manual_evidence.txt
+│   ├── manual_report.md
 │   ├── sample_report.md
 │   ├── sample_brief.md
 │   └── eval_table.md
 └── docs/
-    └── PROJECT_DETAILS.md
+    ├── PROJECT_DETAILS.md
+    └── images/
 ```
 
 Generated databases, virtual environments, and API credentials are excluded from version control.
+
+### Result provenance
+
+| Path | Role |
+|---|---|
+| `results/development/` | Historical prompt-development insight and checker artifacts; not the six-run evaluation. |
+| `results/insights_v1.json`, `results/checked_v1.json` | Byte-identical copies of the corresponding v1 development artifacts. |
+| `results/insights_v2.json`, `results/checked_v2.json` | Separate saved v2 insight and checker artifacts, different from the v2 development files. |
+| `results/brief_v2.json` | Saved v2 brief artifact; not the dashboard's benchmark brief. |
+| `results/manual_catalog.json` | Product and voucher reference data for the assisted manual workflow. |
+| `results/manual_evidence.json`, `results/manual_evidence.txt` | Saved SQL evidence in JSON and text form for the manual workflow. |
+| `results/manual_report.md` | Assisted manual report artifact; not the generated sample report. |
+| `results/evaluation/` | Original six model reports and original scoring summary. |
+| `results/evaluation_rescored/` | Same model reports re-scored with the corrected pattern rule. |
+| `results/content_evaluation/` | Original content samples, human and judge scores, and aggregate summary. |
+| `results/content_evaluation_v2/` | Per-criterion analysis of the original scores, without new model calls. |
+| `results/efficiency/` | Saved benchmark outputs, raw timings and comparison summary; source for saved dashboard mode. |
+| `results/sample_report.md`, `results/sample_brief.md` | Generated exports of the saved benchmark artifacts. |
+| `results/eval_table.md` | Generated comparison of original and corrected metrics plus content and efficiency results. |
+
+The top-level historical artifacts are retained for provenance and are not substituted for the benchmark or evaluation inputs. The original result folders should not be overwritten during offline re-scoring. `src/test_api.py` is an explicit live API smoke script, not part of the offline pytest suite.
 
 ## 12. Engineering Design Decisions
 
@@ -701,7 +753,7 @@ Generated databases, virtual environments, and API credentials are excluded from
 7. Prompt comparison uses only three runs per configuration.
 8. Content samples originate from a selected successful insight report.
 9. Content quality was scored by one human evaluator.
-10. The same Gemini model generates and evaluates content.
+10. The same Gemini model generates and evaluates content; the judge scores samples in batches, which may introduce anchoring.
 11. Structural brief validation does not establish complete promotional accuracy.
 12. Audience demographics, seller characteristics, and customer behavior are not modeled.
 13. The assisted manual benchmark is not an independent productivity experiment.
