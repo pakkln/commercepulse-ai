@@ -174,11 +174,32 @@ def prompt_comparison(original, rescored):
     return lines
 
 
+def criterion_rows(content):
+
+    rows = []
+    for criterion, metrics in content["criterion_agreement"].items():
+        value = metrics["pearson_correlation"]
+        correlation_label = (
+            metrics["correlation_note"] if value is None else f"{value:.3f}"
+        )
+        rows.append((
+            criterion,
+            f"{content['human_criterion_means'][criterion]:.2f}",
+            f"{content['judge_criterion_means'][criterion]:.2f}",
+            f"{metrics['exact_match_rate']:.2%}",
+            f"{metrics['within_one_point_rate']:.2%}",
+            f"{metrics['mean_signed_difference']:+.2f}",
+            correlation_label
+        ))
+    return rows
+
+
 def export_metrics():
 
     experiment = load("evaluation/summary.json")
     rescored = load("evaluation_rescored/summary.json")
     content = load("content_evaluation/summary.json")
+    corrected_content = load("content_evaluation_v2/summary.json")
     efficiency = load("efficiency/summary.json")
 
     lines = [
@@ -197,12 +218,20 @@ def export_metrics():
         "| Content and efficiency metrics | Result |",
         "|---|---:|",
         f"| M5 — Human quality | {content['human_quality_score']:.2f}/5 |",
-        f"| M6 — Human-LLM agreement | {content['human_llm_agreement']:.2%} |",
+        f"| M6 — Human-LLM agreement (original average-score rule) | {content['human_llm_agreement']:.2%} |",
         f"| Automated runtime | {efficiency['pipeline_runtime_sec']:.3f} s |",
         f"| Assisted manual runtime | {efficiency['manual_runtime_sec']:.3f} s |",
         f"| Observed time reduction | {efficiency['time_reduction_percent']:.2f}% |",
         f"| Tokens per benchmark run | {efficiency['total_tokens']:,} |",
         "| API cost | 0 — Gemini free-tier usage |",
+        "",
+        "## M6 — Per-criterion agreement (same saved scores)",
+        "",
+        "| Criterion | Human mean | Judge mean | Exact match | Within one point | Judge minus human | Pearson r |",
+        "|---|---:|---:|---:|---:|---:|---|",
+        *["| " + " | ".join(row) + " |" for row in criterion_rows(corrected_content)],
+        "",
+        "Positive signed differences indicate judge leniency; constant scores make correlation undefined.",
         "",
         "## Methodology",
         "",

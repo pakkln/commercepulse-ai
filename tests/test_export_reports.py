@@ -35,6 +35,15 @@ def test_export_metrics_preserves_inputs(tmp_path, monkeypatch):
         "content_evaluation/summary.json": {
             "human_quality_score": 4.0, "human_llm_agreement": 0.9
         },
+        "content_evaluation_v2/summary.json": {
+            "human_criterion_means": {"natural_thai": 3.0},
+            "judge_criterion_means": {"natural_thai": 5.0},
+            "criterion_agreement": {"natural_thai": {
+                "exact_match_rate": 0.0, "within_one_point_rate": 0.0,
+                "mean_signed_difference": 2.0, "pearson_correlation": None,
+                "correlation_note": "undefined: judge gave constant scores"
+            }}
+        },
         "efficiency/summary.json": {
             "pipeline_runtime_sec": 2.0, "manual_runtime_sec": 10.0,
             "time_reduction_percent": 80.0, "total_tokens": 100
@@ -48,7 +57,8 @@ def test_export_metrics_preserves_inputs(tmp_path, monkeypatch):
     export_reports.export_metrics()
     output = (tmp_path / "eval_table.md").read_text()
     assert "80.00% | 80.00% | 100.00% | 100.00%" in output
-    assert "Human-LLM agreement | 90.00%" in output
+    assert "Human-LLM agreement (original average-score rule) | 90.00%" in output
+    assert "| natural_thai | 3.00 | 5.00 | 0.00% | 0.00% | +2.00 | undefined: judge gave constant scores |" in output
     assert before == {name: (tmp_path / name).read_bytes() for name in inputs}
 
 

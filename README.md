@@ -42,10 +42,11 @@ Original and corrected scoring rules use the same saved model outputs. The origi
 |---|---:|
 | Claim checker tests | 8/8 passed |
 | Human content quality | 4.30/5 |
-| Human–LLM agreement | 95% |
+| Human–LLM agreement (original average-score rule) | 95% |
+| Natural Thai (per criterion) | 25% exact; 60% within one point; judge constant at 5/5 |
 | Automated pipeline runtime | 12.283 s |
 
-Evaluated across six insight-generation runs and 20 bilingual content samples.
+Evaluated across six insight-generation runs and 20 bilingual content samples. The original 95% agreement is not objective accuracy; natural Thai correlation is undefined because the judge gave constant scores. See the [per-criterion results](results/eval_table.md).
 
 ## Dataset & Tech Stack
 

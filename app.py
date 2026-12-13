@@ -18,6 +18,7 @@ from db import run_query
 from insights import generate_insights
 from checker import check_report
 from brief import generate_brief
+from export_reports import criterion_rows
 
 
 RESULTS = ROOT / "results"
@@ -296,6 +297,10 @@ def evaluation_table():
         RESULTS / "content_evaluation" / "summary.json"
     )
 
+    corrected_content = load_json(
+        RESULTS / "content_evaluation_v2" / "summary.json"
+    )
+
     efficiency = load_json(
         RESULTS / "efficiency" / "summary.json"
     )
@@ -339,11 +344,22 @@ def evaluation_table():
             )
         },
         {
-            "Metric": "M6 — Human–LLM agreement",
+            "Metric": "M6 — Original average-score agreement",
             "Result": percent(
                 content["human_llm_agreement"]
             )
         },
+        *[
+            {
+                "Metric": f"M6 — {criterion} (per criterion)",
+                "Result": (
+                    f"Human {human}/5; judge {judge}/5; exact {exact}; "
+                    f"within 1 point {within}; judge minus human {bias}; r: {corr}"
+                )
+            }
+            for criterion, human, judge, exact, within, bias, corr
+            in criterion_rows(corrected_content)
+        ],
         {
             "Metric": "M7 — Automated runtime",
             "Result": (

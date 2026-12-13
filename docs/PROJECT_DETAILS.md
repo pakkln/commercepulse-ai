@@ -515,10 +515,21 @@ M6 = Samples within one point / Total samples
 |---|---:|
 | Samples evaluated | 20 |
 | Samples meeting agreement threshold | 19 |
-| Human–LLM agreement | 95% |
+| Human–LLM agreement (original average-score rule) | 95% |
 | Mean absolute score difference | 0.50 |
 | Mean human score | 4.30 |
 | Mean LLM score | 4.725 |
+
+The corrected per-criterion analysis uses the same saved scores, without new API calls. The original aggregate agreement is retained above.
+
+| Criterion | Human mean | Judge mean | Exact match | Within one point | Judge minus human | Pearson r |
+|---|---:|---:|---:|---:|---:|---|
+| factual | 4.65 | 4.70 | 60.00% | 95.00% | +0.05 | 0.147 |
+| alignment | 4.10 | 4.55 | 40.00% | 95.00% | +0.45 | 0.558 |
+| natural_thai | 3.85 | 5.00 | 25.00% | 60.00% | +1.15 | undefined: judge gave constant scores |
+| actionability | 4.60 | 4.65 | 70.00% | 95.00% | +0.05 | 0.541 |
+
+Positive signed differences indicate judge leniency. Pearson correlation is undefined when either scorer assigns constant scores. These descriptive statistics use one human evaluator and 20 samples.
 
 The results reveal a notable discrepancy in Thai-language evaluation.
 
