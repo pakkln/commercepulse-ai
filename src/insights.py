@@ -1,12 +1,10 @@
 from query_registry import QUERY_REGISTRY
-import os
 import json
 import sys
 import time
 
 from pathlib import Path
-from dotenv import load_dotenv
-from google import genai
+from config import get_client, generate_content
 
 from evidence import collect_evidence
 from schemas import InsightReport
@@ -17,7 +15,6 @@ ROOT = Path(__file__).resolve().parents[1]
 MODEL = "gemini-3.1-flash-lite"
 TEMPERATURE = 0.2
 
-load_dotenv(ROOT / ".env")
 
 
 # Shared instructions for a fair comparison
@@ -46,10 +43,7 @@ def generate_insights(version="v1"):
     if version not in ("v1", "v2"):
         raise ValueError("Version must be v1 or v2")
 
-    api_key = os.getenv("GEMINI_API_KEY")
-
-    if not api_key:
-        raise ValueError("GEMINI_API_KEY not found")
+    client = get_client()
 
     start = time.perf_counter()
 
@@ -68,9 +62,8 @@ def generate_insights(version="v1"):
         + json.dumps(evidence, ensure_ascii=False, indent=2)
     )
 
-    client = genai.Client(api_key=api_key)
-
-    response = client.models.generate_content(
+    response = generate_content(
+        client,
         model=MODEL,
         contents=full_prompt,
         config={

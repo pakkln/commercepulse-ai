@@ -1,20 +1,18 @@
 
 import json
 import time
-import sys
+import argparse
 
 from pathlib import Path
-from insights import generate_insights
-from checker import check_report
-from brief import generate_brief
 
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results/efficiency"
-OUT.mkdir(parents=True, exist_ok=True)
 
 
 def save(name, data):
+
+    OUT.mkdir(parents=True, exist_ok=True)
 
     (OUT / name).write_text(
         json.dumps(data, indent=2, ensure_ascii=False),
@@ -23,6 +21,10 @@ def save(name, data):
 
 
 def automated_benchmark():
+
+    from insights import generate_insights
+    from checker import check_report
+    from brief import generate_brief
 
     start = time.perf_counter()
 
@@ -108,18 +110,17 @@ def compare():
     print(json.dumps(result, indent=2))
 
 
+def main(argv=None):
+    parser = argparse.ArgumentParser()
+    parser.add_argument("mode", choices=('auto', 'manual', 'compare'))
+    args = parser.parse_args(argv)
+    actions = {
+        "auto": automated_benchmark,
+        "manual": manual_benchmark,
+        "compare": compare,
+    }
+    actions[args.mode]()
+
+
 if __name__ == "__main__":
-
-    mode = sys.argv[1]
-
-    if mode == "auto":
-        automated_benchmark()
-
-    elif mode == "manual":
-        manual_benchmark()
-
-    elif mode == "compare":
-        compare()
-
-    else:
-        raise ValueError("Use auto, manual or compare")
+    main()

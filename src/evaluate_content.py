@@ -1,7 +1,7 @@
 
 import csv
 import json
-import sys
+import argparse
 
 from pathlib import Path
 from statistics import correlation, mean
@@ -277,15 +277,16 @@ def summarize():
     return result
 
 
+def main(argv=None):
+    parser = argparse.ArgumentParser()
+    parser.add_argument("mode", choices=('prepare', 'summarize'))
+    args = parser.parse_args(argv)
+    actions = {
+        "prepare": prepare_samples,
+        "summarize": summarize,
+    }
+    actions[args.mode]()
+
+
 if __name__ == "__main__":
-
-    mode = sys.argv[1]
-
-    if mode == "prepare":
-        prepare_samples()
-
-    elif mode == "summarize":
-        summarize()
-
-    else:
-        raise ValueError("Use prepare or summarize")
+    main()

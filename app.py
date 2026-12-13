@@ -5,12 +5,14 @@ import time
 
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent
+
+if not (ROOT / "data" / "commercepulse.duckdb").is_file():
+    raise SystemExit("Database missing. Run python data/generate_data.py from the repository root.")
+
 import gradio as gr
 import pandas as pd
 import matplotlib.pyplot as plt
-
-
-ROOT = Path(__file__).resolve().parent
 
 sys.path.insert(0, str(ROOT / "src"))
 
