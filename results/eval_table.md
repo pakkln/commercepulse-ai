@@ -20,7 +20,7 @@ Re-scoring re-runs the SQL checker, so checker runtime can differ; model-generat
 | M6 — Human-LLM agreement (original average-score rule) | 95.00% |
 | Automated runtime | 12.283 s |
 | Assisted manual runtime | 1530.691 s |
-| Observed time reduction | 99.20% |
+| Observed time reduction (illustrative, single run per workflow, excludes automated review) | 99.20% |
 | Tokens per benchmark run | 9,352 |
 | API cost | 0 — Gemini free-tier usage |
 

@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
+TIME_REDUCTION_LABEL = "Observed time reduction (illustrative, single run per workflow, excludes automated review)"
 
 
 def load(path):
@@ -174,6 +175,19 @@ def prompt_comparison(original, rescored):
     return lines
 
 
+def dashboard_recall_rows(original, rescored):
+    return [
+        {
+            "Metric": f"M1 — Verified pattern recall ({label} scoring rule)",
+            "Result": " / ".join(
+                f"{version}: {summary[version]['mean_metrics']['insight_recall']:.2%}"
+                for version in ("v1", "v2")
+            )
+        }
+        for label, summary in (("original", original), ("corrected", rescored))
+    ]
+
+
 def criterion_rows(content):
 
     rows = []
@@ -221,7 +235,7 @@ def export_metrics():
         f"| M6 — Human-LLM agreement (original average-score rule) | {content['human_llm_agreement']:.2%} |",
         f"| Automated runtime | {efficiency['pipeline_runtime_sec']:.3f} s |",
         f"| Assisted manual runtime | {efficiency['manual_runtime_sec']:.3f} s |",
-        f"| Observed time reduction | {efficiency['time_reduction_percent']:.2f}% |",
+        f"| {TIME_REDUCTION_LABEL} | {efficiency['time_reduction_percent']:.2f}% |",
         f"| Tokens per benchmark run | {efficiency['total_tokens']:,} |",
         "| API cost | 0 — Gemini free-tier usage |",
         "",

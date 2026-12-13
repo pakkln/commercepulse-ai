@@ -354,7 +354,7 @@ Only verified structured evidence is supplied to the campaign brief generator.
 | Unsupported metric | Flag | Pass |
 | Duplicate comparison segment | Flag | Pass |
 
-All eight deterministic tests passed.
+All eight deterministic checker tests passed. They are parametrized in `tests/test_checker.py`; additional regression tests cover evaluation, report export, API error handling, CLI behavior and dashboard presentation. Run `pytest -q` from the repository root after installing `requirements-dev.txt`. The GitHub Actions workflow is configured to run the suite with synthetic data and no API secrets.
 
 ## 7. Campaign Brief and Content Generation
 
@@ -630,7 +630,7 @@ Two execution modes are available:
 
 **Live generation:** Executes the complete AI workflow using the selected insight prompt.
 
-**Saved benchmark:** Displays previously generated outputs and verifies saved claims against the local database without additional API requests.
+**Saved benchmark:** Displays previously generated outputs and verifies saved claims against the local database without additional API requests. The live prompt selector is disabled in this mode and enabled for live generation.
 
 The application is designed to run locally.
 
@@ -641,6 +641,10 @@ commercepulse-ai/
 ├── app.py
 ├── README.md
 ├── requirements.txt
+├── requirements-dev.txt
+├── pytest.ini
+├── .github/
+│   └── workflows/tests.yml
 ├── .env.example
 ├── .gitignore
 ├── data/
@@ -661,7 +665,9 @@ commercepulse-ai/
 │   ├── insights.py
 │   ├── query_registry.py
 │   ├── checker.py
-│   ├── test_checker.py
+│   ├── config.py
+│   ├── dashboard_state.py
+│   ├── test_api.py
 │   ├── catalog.py
 │   ├── brief.py
 │   ├── evaluate.py
@@ -669,18 +675,57 @@ commercepulse-ai/
 │   ├── judge.py
 │   ├── benchmark.py
 │   └── export_reports.py
+├── tests/
+│   ├── conftest.py
+│   ├── test_checker.py
+│   ├── test_evaluate.py
+│   ├── test_content_evaluation.py
+│   ├── test_export_reports.py
+│   ├── test_robustness.py
+│   └── test_dashboard_state.py
 ├── results/
+│   ├── development/
 │   ├── evaluation/
+│   ├── evaluation_rescored/
 │   ├── content_evaluation/
+│   ├── content_evaluation_v2/
 │   ├── efficiency/
+│   ├── insights_v1.json / insights_v2.json
+│   ├── checked_v1.json / checked_v2.json
+│   ├── brief_v2.json
+│   ├── manual_catalog.json
+│   ├── manual_evidence.json / manual_evidence.txt
+│   ├── manual_report.md
 │   ├── sample_report.md
 │   ├── sample_brief.md
 │   └── eval_table.md
 └── docs/
-    └── PROJECT_DETAILS.md
+    ├── PROJECT_DETAILS.md
+    └── images/
 ```
 
 Generated databases, virtual environments, and API credentials are excluded from version control.
+
+### Result provenance
+
+| Path | Role |
+|---|---|
+| `results/development/` | Historical prompt-development insight and checker artifacts; not the six-run evaluation. |
+| `results/insights_v1.json`, `results/checked_v1.json` | Byte-identical copies of the corresponding v1 development artifacts. |
+| `results/insights_v2.json`, `results/checked_v2.json` | Separate saved v2 insight and checker artifacts, different from the v2 development files. |
+| `results/brief_v2.json` | Saved v2 brief artifact; not the dashboard's benchmark brief. |
+| `results/manual_catalog.json` | Product and voucher reference data for the assisted manual workflow. |
+| `results/manual_evidence.json`, `results/manual_evidence.txt` | Saved SQL evidence in JSON and text form for the manual workflow. |
+| `results/manual_report.md` | Assisted manual report artifact; not the generated sample report. |
+| `results/evaluation/` | Original six model reports and original scoring summary. |
+| `results/evaluation_rescored/` | Same model reports re-scored with the corrected pattern rule. |
+| `results/content_evaluation/` | Original content samples, human and judge scores, and aggregate summary. |
+| `results/content_evaluation_v2/` | Per-criterion analysis of the original scores, without new model calls. |
+| `results/efficiency/` | Saved benchmark outputs, raw timings and comparison summary; source for saved dashboard mode. |
+| `results/sample_report.md`, `results/sample_brief.md` | Generated exports of the saved benchmark artifacts. |
+| `results/eval_table.md` | Generated comparison of original and corrected metrics plus content and efficiency results. |
+
+The top-level historical artifacts are retained for provenance and are not substituted for the benchmark or evaluation inputs. The original result folders should not be overwritten during offline re-scoring. `src/test_api.py` is an explicit live API smoke script, not part of the offline pytest suite.
 
 ## 12. Engineering Design Decisions
 
@@ -708,7 +753,7 @@ Generated databases, virtual environments, and API credentials are excluded from
 7. Prompt comparison uses only three runs per configuration.
 8. Content samples originate from a selected successful insight report.
 9. Content quality was scored by one human evaluator.
-10. The same Gemini model generates and evaluates content.
+10. The same Gemini model generates and evaluates content; the judge scores samples in batches, which may introduce anchoring.
 11. Structural brief validation does not establish complete promotional accuracy.
 12. Audience demographics, seller characteristics, and customer behavior are not modeled.
 13. The assisted manual benchmark is not an independent productivity experiment.

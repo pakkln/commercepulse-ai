@@ -20,7 +20,8 @@ from db import run_query
 from insights import generate_insights
 from checker import check_report
 from brief import generate_brief
-from export_reports import criterion_rows
+from export_reports import criterion_rows, TIME_REDUCTION_LABEL, dashboard_recall_rows
+from dashboard_state import SAVED_MODE, LIVE_MODE, prompt_selector_update
 
 
 RESULTS = ROOT / "results"
@@ -230,7 +231,7 @@ Human review is required before campaign execution.
 
 def run_pipeline(version, mode):
 
-    if mode == "Saved benchmark (no API calls)":
+    if mode == SAVED_MODE:
 
         folder = RESULTS / "efficiency"
 
@@ -295,6 +296,10 @@ def evaluation_table():
         RESULTS / "evaluation" / "summary.json"
     )
 
+    rescored = load_json(
+        RESULTS / "evaluation_rescored" / "summary.json"
+    )
+
     content = load_json(
         RESULTS / "content_evaluation" / "summary.json"
     )
@@ -311,13 +316,7 @@ def evaluation_table():
     v2 = experiment["v2"]["mean_metrics"]
 
     return pd.DataFrame([
-        {
-            "Metric": "M1 — Verified pattern recall",
-            "Result": (
-                f"v1: {percent(v1['insight_recall'])} / "
-                f"v2: {percent(v2['insight_recall'])}"
-            )
-        },
+        *dashboard_recall_rows(experiment, rescored),
         {
             "Metric": "M2 — Decoy claim rate",
             "Result": (
@@ -375,7 +374,7 @@ def evaluation_table():
             )
         },
         {
-            "Metric": "M7 — Observed time reduction",
+            "Metric": f"M7 — {TIME_REDUCTION_LABEL}",
             "Result": (
                 f"{efficiency['time_reduction_percent']:.2f}%"
             )
@@ -516,15 +515,13 @@ not an official Shopee product.**
             version = gr.Radio(
                 choices=["v1", "v2"],
                 value="v1",
-                label="Live prompt version"
+                label="Live prompt version",
+                interactive=False
             )
 
             mode = gr.Radio(
-                choices=[
-                    "Saved benchmark (no API calls)",
-                    "Live generation"
-                ],
-                value="Saved benchmark (no API calls)",
+                choices=[SAVED_MODE, LIVE_MODE],
+                value=SAVED_MODE,
                 label="Execution mode"
             )
 
@@ -602,6 +599,12 @@ Three runs per insight prompt and
 - Automated runtime excludes human review and approval.
 - Results do not establish real commercial impact.
 """)
+
+    mode.change(
+        fn=prompt_selector_update,
+        inputs=mode,
+        outputs=version
+    )
 
     run_button.click(
         fn=run_pipeline,

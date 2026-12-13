@@ -59,6 +59,7 @@ def test_export_metrics_preserves_inputs(tmp_path, monkeypatch):
     assert "80.00% | 80.00% | 100.00% | 100.00%" in output
     assert "Human-LLM agreement (original average-score rule) | 90.00%" in output
     assert "| natural_thai | 3.00 | 5.00 | 0.00% | 0.00% | +2.00 | undefined: judge gave constant scores |" in output
+    assert "Observed time reduction (illustrative, single run per workflow, excludes automated review) | 80.00%" in output
     assert before == {name: (tmp_path / name).read_bytes() for name in inputs}
 
 
@@ -72,3 +73,10 @@ def test_missing_rescored_summary_does_not_overwrite_report(tmp_path, monkeypatc
     with pytest.raises(FileNotFoundError, match="evaluation_rescored"):
         export_reports.export_metrics()
     assert report.read_text() == "existing report"
+
+
+def test_dashboard_recall_labels():
+    assert export_reports.dashboard_recall_rows(summary(0.8), summary(1.0)) == [
+        {"Metric": "M1 — Verified pattern recall (original scoring rule)", "Result": "v1: 80.00% / v2: 80.00%"},
+        {"Metric": "M1 — Verified pattern recall (corrected scoring rule)", "Result": "v1: 100.00% / v2: 100.00%"}
+    ]
